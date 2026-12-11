@@ -1,0 +1,2839 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)https://tambola-om.github.io/lebest-pisode/ -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 Réalisateur IA – PixVerse V6 (ZRO) – Épisodes v5</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #0a0f1e;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            color: #e2e8f0;
+        }
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            background: #141b2b;
+            padding: 25px;
+            border-radius: 20px;
+            border: 1px solid #2a3a5a;
+        }
+        h1 {
+            font-size: 2rem;
+            border-left: 6px solid #facc15;
+            padding-left: 16px;
+            margin-bottom: 6px;
+            color: white;
+        }
+        h1 small {
+            font-size: 0.8rem;
+            color: #facc15;
+            font-weight: 400;
+            display: block;
+            margin-top: 4px;
+        }
+        .banner {
+            background: #1a253a;
+            border: 1px solid #2a3a5a;
+            border-radius: 12px;
+            padding: 12px 18px;
+            margin: 14px 0 18px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            align-items: center;
+            color: #94a3b8;
+            font-size: 0.85rem;
+        }
+        .banner .tag {
+            background: #facc15;
+            color: #0a0f1e;
+            font-weight: 700;
+            padding: 3px 14px;
+            border-radius: 30px;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+        }
+        .banner strong { color: white; }
+        .api-row {
+            background: #1a253a;
+            padding: 10px 16px;
+            border-radius: 10px;
+            border-left: 5px solid #facc15;
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+        .api-row input {
+            flex: 1;
+            min-width: 180px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid #2a3a5a;
+            background: #0f172a;
+            color: white;
+            font-size: 0.9rem;
+        }
+        .api-row input:focus { outline: 2px solid #facc15; border-color: transparent; }
+        .api-row select {
+            min-width: 180px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid #2a3a5a;
+            background: #0f172a;
+            color: white;
+            font-size: 0.9rem;
+        }
+        .api-row select:focus { outline: 2px solid #facc15; border-color: transparent; }
+        .api-row .badge {
+            background: #facc15;
+            color: #0a0f1e;
+            padding: 2px 14px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 700;
+        }
+        .upload-area {
+            background: #1a253a;
+            border: 2px dashed #2a3a5a;
+            border-radius: 14px;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 16px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .upload-area:hover { border-color: #facc15; background: #1f2d45; }
+        .upload-area img { max-width: 180px; max-height: 180px; border-radius: 10px; margin-top: 8px; }
+        .upload-area input[type="file"] { display: none; }
+        .example-selector {
+            background: #1a253a;
+            padding: 12px 16px;
+            border-radius: 10px;
+            border-left: 5px solid #8b5cf6;
+            margin: 14px 0;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+        .example-selector select {
+            flex: 2;
+            min-width: 180px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid #2a3a5a;
+            background: #0f172a;
+            color: white;
+            font-size: 0.9rem;
+        }
+        .example-selector select:focus { outline: 2px solid #8b5cf6; border-color: transparent; }
+        .example-selector .preview {
+            flex: 1;
+            min-width: 120px;
+            font-size: 0.8rem;
+            color: #94a3b8;
+            font-style: italic;
+            padding: 4px 12px;
+            background: #0f172a;
+            border-radius: 8px;
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+            background: #1a253a;
+            padding: 16px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+        .form-group label {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            display: block;
+            margin-bottom: 2px;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 7px 10px;
+            border-radius: 8px;
+            border: 1px solid #2a3a5a;
+            background: #0f172a;
+            color: white;
+            font-size: 0.85rem;
+        }
+        .form-group textarea { min-height: 40px; resize: vertical; font-family: inherit; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: 2px solid #facc15;
+            border-color: transparent;
+        }
+        .style-hint { font-size: 0.7rem; color: #94a3b8; margin-top: 3px; display: block; font-style: italic; }
+        .calc-hint { font-size: 0.7rem; color: #facc15; margin-top: 3px; display: block; font-weight: 600; }
+        .btn-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 4px; }
+        .btn {
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            border: none;
+            cursor: pointer;
+            transition: 0.2s;
+            white-space: nowrap;
+        }
+        .btn-primary { background: #facc15; color: #0a0f1e; }
+        .btn-primary:hover { background: #eab308; transform: translateY(-2px); }
+        .btn-primary:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+        .btn-secondary { background: #2a3a5a; color: white; }
+        .btn-secondary:hover { background: #3a4a6a; }
+        .btn-success { background: #22c55e; color: #0a0f1e; }
+        .btn-success:hover { background: #16a34a; }
+        .btn-warning { background: #f59e0b; color: #0a0f1e; }
+        .btn-warning:hover { background: #d97706; }
+        .btn-danger { background: #ef4444; color: white; }
+        .btn-danger:hover { background: #dc2626; }
+        .btn-outline { background: transparent; color: #facc15; border: 2px solid #facc15; }
+        .btn-outline:hover { background: #facc15; color: #0a0f1e; }
+        .btn-sm { padding: 5px 14px; font-size: 0.75rem; }
+        .status { padding: 10px 14px; border-radius: 10px; margin: 10px 0; }
+        .status.loading { background: #1a253a; color: #facc15; border-left: 4px solid #facc15; }
+        .status.error { background: #3a1a1a; color: #f87171; border-left: 4px solid #ef4444; }
+        .status.success { background: #1a3a1a; color: #86efac; border-left: 4px solid #22c55e; }
+        .status.warning { background: #3a2a1a; color: #fbbf24; border-left: 4px solid #f59e0b; }
+        .result-box {
+            background: #0f172a;
+            border: 1px solid #2a3a5a;
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin: 12px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.8rem;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            color: #e2e8f0;
+            border-left: 6px solid #facc15;
+            min-height: 100px;
+        }
+        .result-box[contenteditable="true"]:focus {
+            outline: 2px solid #facc15;
+            border-color: transparent;
+        }
+        .episode-container { margin-top: 24px; border-top: 2px solid #1a253a; padding-top: 16px; }
+        .episode-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: white;
+            margin: 12px 0 6px;
+        }
+        .prompt-card {
+            background: #111a2a;
+            border: 1px solid #2a3a5a;
+            border-radius: 14px;
+            padding: 14px;
+            margin: 14px 0;
+            border-left: 6px solid #8b5cf6;
+        }
+        .prompt-card.warning-border { border-left-color: #f59e0b; }
+        .prompt-card-header {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .prompt-card-header .num {
+            background: #8b5cf6;
+            color: white;
+            font-weight: 700;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+        }
+        .prompt-card-header .dur {
+            background: #0f172a;
+            color: #facc15;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            border: 1px solid #2a3a5a;
+        }
+        .storyboard-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.75rem;
+            margin: 10px 0;
+        }
+        .storyboard-table th {
+            background: #1a253a;
+            color: #facc15;
+            padding: 8px 6px;
+            text-align: left;
+            font-weight: 600;
+        }
+        .storyboard-table td, .storyboard-table th {
+            border: 1px solid #2a3a5a;
+            padding: 6px;
+            vertical-align: top;
+        }
+        .storyboard-table tr:nth-child(even) { background: #111a2a; }
+        .scene-id { color: #facc15; font-weight: 700; }
+        .dialogue-cell {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            align-items: stretch;
+            min-width: 200px;
+        }
+        .dialogue-input {
+            width: 100%;
+            padding: 6px 8px;
+            border-radius: 6px;
+            border: 1px solid #2a3a5a;
+            background: #0f172a;
+            color: #e2e8f0;
+            font-size: 0.8rem;
+            font-family: 'Segoe UI', sans-serif;
+            resize: vertical;
+            min-height: 60px;
+            line-height: 1.4;
+        }
+        .dialogue-input:focus {
+            outline: 2px solid #facc15;
+            border-color: transparent;
+        }
+        .dialogue-cell .btn-sm {
+            align-self: flex-end;
+            margin-top: 2px;
+        }
+        .meta-section {
+            background: #1a253a;
+            padding: 12px 16px;
+            border-radius: 10px;
+            margin: 10px 0;
+            border-left: 5px solid #8b5cf6;
+        }
+        .meta-section h3 {
+            color: #94a3b8;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 4px 0 2px;
+        }
+        .meta-section p { color: #e2e8f0; margin: 2px 0 6px; font-size: 0.9rem; }
+        .voice-lines { display: flex; flex-wrap: wrap; gap: 5px; }
+        .voice-lines span {
+            background: #0f172a;
+            padding: 3px 12px;
+            border-radius: 30px;
+            border: 1px dashed #2a3a5a;
+            color: #facc15;
+            font-style: italic;
+            font-size: 0.8rem;
+        }
+        .continuity-box {
+            background: #1a253a;
+            padding: 10px 14px;
+            border-radius: 10px;
+            margin: 10px 0;
+            border-left: 5px solid #8b5cf6;
+            color: #e2e8f0;
+            font-size: 0.85rem;
+        }
+        .credit-badge {
+            display: inline-block;
+            background: #1a253a;
+            color: #facc15;
+            padding: 2px 12px;
+            border-radius: 20px;
+            font-size: 0.65rem;
+            font-weight: 600;
+            border: 1px solid #2a3a5a;
+        }
+        .credit-badge.gold { background: #facc15; color: #0a0f1e; border-color: #facc15; }
+        .credit-badge.style-badge { background: #8b5cf6; color: white; border-color: #8b5cf6; }
+        .credit-badge.warning-badge { background: #f59e0b; color: #0a0f1e; border-color: #f59e0b; }
+        .credit-badge.success-badge { background: #22c55e; color: #0a0f1e; border-color: #22c55e; }
+        .credit-badge.act1 { background: #3b82f6; color: white; border-color: #3b82f6; }
+        .credit-badge.act2 { background: #8b5cf6; color: white; border-color: #8b5cf6; }
+        .credit-badge.act3 { background: #facc15; color: #0a0f1e; border-color: #facc15; }
+        .flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+        .memory-box {
+            background: #1a253a;
+            border-left: 5px solid #facc15;
+            padding: 10px 14px;
+            border-radius: 10px;
+            margin: 10px 0;
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+        .memory-box strong { color: #facc15; }
+        .prompt-tips {
+            background: #1a253a;
+            padding: 12px 16px;
+            border-radius: 10px;
+            border-left: 5px solid #22c55e;
+            margin: 10px 0;
+            font-size: 0.8rem;
+        }
+        .prompt-tips ul { margin: 4px 0 0 18px; color: #94a3b8; }
+        .prompt-tips ul li { margin-bottom: 2px; }
+        .prompt-tips strong { color: #facc15; }
+        .reco-box {
+            background: #1a253a;
+            border-left: 5px solid #8b5cf6;
+            padding: 8px 12px;
+            border-radius: 10px;
+            margin: 6px 0;
+            color: #e2e8f0;
+            font-size: 0.85rem;
+        }
+        .provider-row {
+            background: #1a253a;
+            padding: 10px 16px;
+            border-radius: 10px;
+            border-left: 5px solid #22c55e;
+            margin-bottom: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+        .provider-row select {
+            min-width: 200px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid #2a3a5a;
+            background: #0f172a;
+            color: white;
+            font-size: 0.9rem;
+        }
+        .provider-row select:focus { outline: 2px solid #22c55e; border-color: transparent; }
+        .provider-row .hint {
+            font-size: 0.7rem;
+            color: #64748b;
+            width: 100%;
+        }
+        .episode-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin: 8px 0 4px;
+            padding: 8px 12px;
+            background: #0f172a;
+            border-radius: 10px;
+            border: 1px dashed #2a3a5a;
+        }
+        .episode-toolbar .label {
+            font-size: 0.75rem;
+            color: #94a3b8;
+            font-weight: 600;
+        }
+        .session-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin: 10px 0;
+            padding: 8px 12px;
+            background: #0f172a;
+            border-radius: 10px;
+            border: 1px solid #2a3a5a;
+        }
+        .session-bar .info {
+            font-size: 0.78rem;
+            color: #94a3b8;
+            flex: 1;
+            min-width: 180px;
+        }
+        .session-bar .info b { color: #facc15; }
+        .act-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 8px 0;
+            font-size: 0.75rem;
+            color: #94a3b8;
+        }
+        .act-legend span {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .act-legend i {
+            width: 10px;
+            height: 10px;
+            border-radius: 3px;
+            display: inline-block;
+        }
+        .act-legend i.a1 { background: #3b82f6; }
+        .act-legend i.a2 { background: #8b5cf6; }
+        .act-legend i.a3 { background: #facc15; }
+        @media (max-width: 600px) {
+            .container { padding: 14px; }
+            h1 { font-size: 1.3rem; }
+            .form-grid { grid-template-columns: 1fr; }
+            .storyboard-table { font-size: 0.65rem; }
+            .storyboard-table td, .storyboard-table th { padding: 4px; }
+            .dialogue-input { min-height: 40px; font-size: 0.7rem; }
+            .dialogue-cell { min-width: 120px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>
+        🎬 RÉALISATEUR IA – ÉPISODES v5
+        <small>Spielberg · Cameron · Nolan · Deakins · Williams · Kahn · ZRO</small>
+    </h1>
+
+    <div class="banner">
+        <span class="tag">🎬 ÉPISODES v5</span>
+        <span><strong>Règles 69 · 70 · 71 · 72 · 73 · 75 · 77 · 78</strong></span>
+        <span>🔒 <strong>Règle 77</strong> : INTERDICTION DES GROS PLANS</span>
+        <span>🔒 <strong>Prompt en anglais · dialogues dans la langue choisie</strong></span>
+        <span>🔒 <strong>Guillemets " " dans le prompt</strong></span>
+        <span>📼 <strong>Série = 3 actes calculés par la durée</strong></span>
+        <span>🎨 <strong>Style verrouillé sur tous les prompts</strong></span>
+        <span>🧠 <strong>Continuité narrative + visuelle</strong></span>
+        <span>🗣️ <strong>Min. 2 dialogues par prompt (sur 2 scènes)</strong></span>
+        <span>🎭 <strong>Scènes par prompt contrôlées</strong></span>
+        <span>🔄 <strong>Régénération par prompt</strong></span>
+        <span>🎥 <strong>Mode PixVerse : T2V / I2V</strong></span>
+    </div>
+
+    <div class="provider-row">
+        🏢 <strong>Fournisseur :</strong>
+        <select id="providerSelect">
+            <option value="zro" selected="">ZRO (moonmath)</option>
+            <option value="agnes">Agnes AI</option>
+            <option value="openrouter">OpenRouter</option>
+            <option value="google">Google AI Studio</option>
+            <option value="zai">Z.ai (GLM)</option>
+            <option value="nvidia">NVIDIA NIM</option>
+        </select>
+        <span class="badge" id="providerBadge" style="background:#22c55e;color:#0a0f1e;padding:2px 14px;border-radius:20px;font-size:0.7rem;font-weight:700;">Agnes AI</span>
+        <span class="hint" id="providerHint">URL : https://apihub.agnes-ai.com/v1 — Modèles : agnes-2.5-flash (gratuit), agnes-3.0-flash</span>
+    </div>
+
+    <div class="api-row">
+        🔑 <strong>Clé API :</strong>
+        <input type="password" id="apiKey" placeholder="Collez votre clé API" value="sk-roxZr15alwrhMEBT3UzVOg">
+        <span style="font-size:0.75rem; color:#64748b;">(stockée localement)</span>
+        <select id="modelSelect"><option value="agnes-2.5-flash">agnes-2.5-flash (gratuit)</option><option value="agnes-3.0-flash">agnes-3.0-flash</option></select>
+        <button class="btn btn-outline btn-sm" id="listModelsBtn" type="button">🔄 Lister les modèles</button>
+        <span class="badge">🎬 ZRO</span>
+    </div>
+
+    <div class="upload-area" id="uploadArea">
+        <label for="imageUpload" style="cursor:pointer;display:block;">
+            <div style="font-size:1.8rem;">📤</div>
+            <div style="font-weight:600; color:white;">Cliquez pour uploader une image de référence (optionnel)</div>
+            <div style="font-size:0.75rem; color:#94a3b8;">PNG, JPG, WEBP — L'IA analysera cette image</div>
+        </label>
+        <input type="file" id="imageUpload" accept="image/*">
+        <div id="imagePreview" style="margin-top:6px;"></div>
+        <div id="imageAnalysisResult" style="margin-top: 6px; font-size: 0.85rem; color: rgb(134, 239, 172); display: none;">✅ Image analysée et mémorisée !</div>
+    </div>
+
+    <div id="memoryDisplay" class="memory-box" style="display: none;">
+        <strong>🧠 Mémoire visuelle <span id="memorySource">(image analysée, utilisée dans les prompts)</span> :</strong><br>
+        <span id="memoryText"></span><br>
+        <button class="btn btn-danger btn-sm" id="forgetImageBtn" style="margin-top:6px;">🗑️ Oublier cette image</button>
+    </div>
+
+    <div class="example-selector">
+        <label for="exampleSelect" style="color:#94a3b8;font-weight:600;font-size:0.8rem;">📋 Idée :</label>
+        <select id="exampleSelect">
+            <option value="">-- Choisissez une idée --</option>
+            <option value="pilote">🚀 Un pilote dans un cockpit futuriste, lumières bleues, concentration.</option>
+            <option value="detective">🕵️ Un détective dans une ruelle nocturne, pluie, néons rouges, marche lente, tension.</option>
+            <option value="guerriere">⚔️ Une guerrière dans un désert brûlant, vent fort, manteau qui flotte, détermination.</option>
+            <option value="astronaute">🚀 Un astronaute sur une lune violette, silence, marche lente, mystère.</option>
+            <option value="cowboy">🤠 Un cow-boy dans une ville fantôme, poussière, regard fixe, suspense.</option>
+            <option value="elfe">🧝 Une elfe dans une forêt ancienne, lumière dorée, marche lente, magie.</option>
+            <option value="phare">🌊 Un gardien de phare reçoit un signal radio inattendu, nuit, vent, tension.</option>
+            <option value="chat_chien">🐱 Un chat errant rencontre un chien dans une ruelle, ils se méfient puis s'approchent.</option>
+        </select>
+        <button class="btn btn-outline btn-sm" id="loadExampleBtn">📥 Charger</button>
+        <div class="preview" id="examplePreview">Aperçu de l'idée...</div>
+    </div>
+
+    <div class="prompt-tips">
+        <strong>🎬 RÈGLES ACTIVES (v5) :</strong>
+        <ul>
+            <li><strong>Règle 69</strong> — Image‑to‑Video : NE PAS décrire le personnage puisque l'image de référence est dans PixVerse (sauf vêtements connus par l'analyse), que l'image ait été analysée dans l'app ou non. Désactivée en Text-to-Video (le personnage DOIT être décrit).</li>
+            <li><strong>Règle 70</strong> — Tir et détonation : isoler le tir dans une phrase séparée.</li>
+            <li><strong>Règle 71</strong> — Tir UNIQUEMENT sur instruction explicite : <em>"NO shot. Finger off trigger."</em></li>
+            <li><strong>Règle 72</strong> — Synchro labiale : minimum 2 dialogues (1 par scène max), le modèle peut en ajouter. Caméra stable, lèvres visibles.</li>
+            <li><strong>Règle 73</strong> — Continuité ultra‑précise : <em>"resume_fin"</em> décrit la dernière image.</li>
+            <li><strong>Règle 75</strong> — Description complète des vêtements dans le resume_fin (même les parties invisibles).</li>
+            <li><strong>Règle 77</strong> — INTERDICTION DES GROS PLANS. Utiliser UNIQUEMENT : medium shot, wide shot, full shot.</li>
+            <li><strong>🎬 Ouverture</strong> — Le 1er prompt de la série installe le monde (plan d'établissement + musique) puis le personnage dans son quotidien, avec des détails de décor qui révèlent qui il est. Pas d'action. Minimum 1 dialogue (scène 1 muette). Le 2e prompt poursuit l'installation et amène l'élément perturbateur (si 3 prompts ou plus par épisode).</li>
+            <li><strong>Règle 78</strong> — Objets et armes : état exact noté, cohérent d'un prompt à l'autre.</li>
+            <li><strong>Dialogues</strong> — Le prompt PixVerse est toujours en ANGLAIS ; seuls les dialogues sont dans la langue choisie (Français par défaut).</li>
+            <li><strong>Guillemets</strong> — Dans le prompt final : guillemets droits " ". Dans le tableau : « » (affichage).</li>
+            <li><strong>📺 Structure en 3 actes</strong> — La durée totale de la série détermine le nombre d'épisodes. Les actes sont calculés automatiquement (25% / 50% / 25%). Le LLM reçoit l'acte global et le timecode.</li>
+            <li><strong>🎨 Style verrouillé</strong> — Le style choisi est injecté à l'identique dans CHAQUE prompt (tag court en tête + negative prompt spécifique). Même si le LLM l'oublie, le garde-fou le réinjecte.</li>
+            <li><strong>📸 Style + Image</strong> — Si une image est fournie ET que le style est 3D, l'image sert uniquement d'identité : le rendu final doit être re-stylisé en 3D (pas de peau photoréaliste).</li>
+            <li><strong>🧠 Continuité narrative</strong> — Chaque prompt produit <em>resume_histoire</em> (2 phrases) et <em>synthese_histoire</em> (5 phrases cumulatives) pour éviter la répétition sur N épisodes.</li>
+            <li><strong>🗣️ Minimum 2 dialogues par prompt</strong> — Chaque prompt DOIT contenir au moins 2 dialogues distincts, répartis sur AU MOINS 2 scènes différentes. Retry automatique (2 fois) + badge warning si insuffisant.</li>
+            <li><strong>🎭 Scènes par prompt</strong> — Nombre de scènes imposé par prompt (2 à 6). Vérifié après génération : si le LLM en met plus ou moins, badge warning.</li>
+            <li><strong>🔄 Régénération par prompt</strong> — Chaque prompt-card a un bouton "🔄 Régénérer" pour relancer uniquement ce prompt sans toucher au reste.</li>
+            <li><strong>🎥 Mode PixVerse</strong> — Text-to-Video (pas d'image dans PixVerse, le personnage DOIT être décrit) ou Image-to-Video (image fournie à PixVerse, Règle 69 active).</li>
+        </ul>
+    </div>
+
+    <div class="form-grid">
+        <div class="form-group">
+            <label>Votre idée de film / série</label>
+            <textarea id="idea" rows="2" placeholder="Ex: Un pilote dans un cockpit futuriste...">Un détective dans une ruelle nocturne, pluie, néons rouges, marche lente, tension.</textarea>
+        </div>
+        <div class="form-group">
+            <label>Lieu / Décor (optionnel)</label>
+            <input type="text" id="location" placeholder="Ex: Ruelle, cockpit, jungle...">
+        </div>
+        <div class="form-group">
+            <label>Intrigue / fil rouge (optionnel)</label>
+            <input type="text" id="plot" placeholder="Ex: il cherche son frère disparu...">
+        </div>
+        <div class="form-group">
+            <label>Style visuel</label>
+            <select id="style">
+                <optgroup label="🎬 Cinéma / réaliste">
+                    <option value="realiste" selected="">Cinématique réaliste</option>
+                    <option value="film_noir">Film noir</option>
+                    <option value="cyberpunk">Cyberpunk néon</option>
+                    <option value="medieval">Médiéval fantastique</option>
+                </optgroup>
+                <optgroup label="🧸 Animation 3D">
+                    <option value="pixar3d">🍿 3D Pixar Cartoon</option>
+                    <option value="pixar_aventure">🗺️ 3D Pixar Aventure</option>
+                    <option value="pixar_conte">📖 3D Pixar Conte</option>
+                </optgroup>
+            </select>
+            <span class="style-hint" id="styleHint" title="Photorealistic cinematic film still: shot on ARRI Alexa with anamorphic lenses, natural skin texture with visible pores and fine detail, real-world materials and physics, filmic color science, soft volumetric lighting, subtle 35mm film grain, shallow depth of field. Not cartoon, not 3D render.">🎬 Cinématique réaliste — Photoréalisme cinéma, peau naturelle, lumière volumétrique.</span>
+        </div>
+        <div class="form-group">
+            <label>Mode PixVerse</label>
+            <select id="pixverseMode">
+                <option value="image2video" selected="">Image-to-Video (image de référence dans PixVerse)</option>
+                <option value="text2video">Text-to-Video (aucune image dans PixVerse)</option>
+            </select>
+            <span class="calc-hint" id="modeHint">Image-to-Video : PixVerse voit ton image de référence. Le personnage n'est jamais décrit physiquement, image analysée ou non.</span>
+        </div>
+        <div class="form-group">
+            <label>Durée totale de la série (minutes)</label>
+            <input type="number" id="seriesMinutes" value="10" min="1" max="600" step="1">
+            <span class="calc-hint" id="seriesCalc">10 min ÷ 50 s = 12 épisodes</span>
+        </div>
+        <div class="form-group">
+            <label>Prompts par épisode</label>
+            <select id="promptsPerEpisode">
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5" selected="">5 (50 s)</option>
+                <option value="6">6</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Scènes par prompt</label>
+            <select id="scenesPerPrompt">
+                <option value="2">2</option>
+                <option value="3" selected="">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Durée / prompt (s)</label>
+            <input type="number" id="promptDuration" value="10" min="5" max="30" step="1">
+        </div>
+        <div class="form-group">
+            <label>Épisodes à générer maintenant</label>
+            <input type="number" id="episodesToGenerate" value="1" min="1" max="12">
+            <span class="calc-hint" id="episodesCalc">1 sur 12</span>
+        </div>
+        <div class="form-group">
+            <label>Qualité</label>
+            <select id="quality">
+                <option value="360p">360p</option>
+                <option value="540p">540p</option>
+                <option value="720p" selected="">720p</option>
+                <option value="1080p">1080p</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Mode mouvement</label>
+            <select id="motionMode">
+                <option value="Normal">Normal</option>
+                <option value="Fast">Fast</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Mode audio</label>
+            <select id="audioMode">
+                <option value="Auto Sound">Auto Sound</option>
+                <option value="Custom">Personnalisé</option>
+                <option value="None">Silence</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Langue dialogues</label>
+            <select id="dialogLanguage">
+                <option value="Français" selected="">Français</option>
+                <option value="Anglais">Anglais</option>
+                <option value="Espagnol">Espagnol</option>
+            </select>
+        </div>
+        <div class="form-group" style="grid-column:1/-1;">
+            <div class="btn-group">
+                <button class="btn btn-primary" id="analyzeBtn">🔍 Analyser l'image</button>
+                <button class="btn btn-primary" id="generateBtn">🚀 Générer</button>
+                <button class="btn btn-secondary" id="nextBtn" disabled="">⏩ Épisode suivant</button>
+                <button class="btn btn-danger" id="cancelBtn" style="display:none;">⏹ Annuler</button>
+                <button class="btn btn-warning" id="draftBtn">📝 Brouillon</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="act-legend" id="actLegend"><span><i class="a1"></i> Acte I · épisodes 1–3</span><span><i class="a2"></i> Acte II · épisodes 4–9</span><span><i class="a3"></i> Acte III · épisodes 10–12</span></div>
+
+    <div class="session-bar">
+        <span class="info" id="sessionInfo">💾 Session v5 : <b>1/12</b> épisode(s) (8%) · <b>5</b> prompt(s) sauvegardés.</span>
+        <button class="btn btn-outline btn-sm" id="exportBtn" type="button">⬇️ Exporter</button>
+        <label class="btn btn-outline btn-sm" style="margin:0;">⬆️ Importer
+            <input type="file" id="importFile" accept="application/json,.json" style="display:none">
+        </label>
+        <button class="btn btn-outline btn-sm" id="newSessionBtn" type="button">🆕 Nouvelle session</button>
+    </div>
+
+    <div id="status"></div>
+    <div id="episodesContainer" class="episode-container"></div>
+</div>
+
+<script>
+// ============================================================
+// 0. STYLE PRESETS
+// ============================================================
+const STYLE_PRESETS = {
+    realiste: {
+        label: 'Cinématique réaliste', icon: '🎬', render3d: false,
+        short: 'Photoréalisme cinéma, peau naturelle, lumière volumétrique.',
+        prompt: 'Photorealistic cinematic film still: shot on ARRI Alexa with anamorphic lenses, natural skin texture with visible pores and fine detail, real-world materials and physics, filmic color science, soft volumetric lighting, subtle 35mm film grain, shallow depth of field. Not cartoon, not 3D render.',
+        tag: 'photorealistic cinematic film still, ARRI Alexa anamorphic lens, natural skin texture, volumetric light, subtle 35mm grain',
+        negative: 'cartoon, 3D render, illustration, anime, plastic skin, oversaturated'
+    },
+    film_noir: {
+        label: 'Film noir', icon: '🕶️', render3d: false,
+        short: 'Noir 1940, ombres de stores, fumée, grain 35 mm.',
+        prompt: 'Classic film noir: high-contrast black and white, hard venetian-blind shadows across faces, cigarette smoke in beams of light, 1940s wardrobe, deep blacks and silver highlights, 35mm grain, moody chiaroscuro lighting.',
+        tag: 'classic film noir, black and white, hard venetian-blind shadows, 1940s wardrobe, heavy 35mm grain',
+        negative: 'color, modern clothes, flat lighting, digital look, cartoon'
+    },
+    cyberpunk: {
+        label: 'Cyberpunk néon', icon: '🌆', render3d: false,
+        short: 'Néons magenta/cyan, pluie, chrome, brume volumétrique.',
+        prompt: 'Cyberpunk neon aesthetic: rain-slicked streets reflecting magenta and cyan neon signage, holographic billboards, chrome and wet glass, volumetric fog, anamorphic lens flares, high-tech dystopian detail, teal-and-magenta grading.',
+        tag: 'cyberpunk neon, rain-soaked street, magenta and cyan neon glow, chrome, volumetric fog, anamorphic flares',
+        negative: 'daylight, rustic, medieval, pastel, cartoon'
+    },
+    medieval: {
+        label: 'Médiéval fantastique', icon: '⚔️', render3d: false,
+        short: 'Châteaux de pierre, torches, brume, tissus lourds.',
+        prompt: 'Medieval fantasy epic: torch-lit stone castles, weathered armor and heavy wool cloth, misty pine forests, painterly realism, warm firelight against cold blue night, atmospheric haze, epic wide compositions.',
+        tag: 'medieval fantasy, torch-lit stone castle, weathered armor, heavy wool, misty forest, warm firelight',
+        negative: 'modern objects, neon, sci-fi, plastic, cartoon'
+    },
+    pixar3d: {
+        label: '3D Pixar Cartoon', icon: '🍿', render3d: true,
+        short: 'CGI Pixar : personnages stylisés, yeux expressifs, lumière cinéma.',
+        prompt: 'Pixar / Disney-Pixar style 3D animated feature film: full CGI render, stylized appealing characters with large expressive eyes and soft rounded proportions, smooth subsurface-scattered skin, hand-crafted detailed environments, rich but natural color palette, cinematic volumetric lighting with warm key light, soft global illumination, ray-traced reflections, gentle depth of field, polished 4K family-animation look. Not photorealistic, not live action.',
+        tag: 'Pixar-style 3D animated film, full CGI render, stylized appealing characters with big expressive eyes, soft subsurface skin, cinematic volumetric lighting, ray-traced reflections, polished 4K animation',
+        negative: 'photorealism, live action, uncanny valley, low-poly, flat lighting, broken topology, muddy textures'
+    },
+    pixar_aventure: {
+        label: '3D Pixar Aventure', icon: '🗺️', render3d: true,
+        short: '3D d\'aventure héroïque, poses dynamiques, lumière dramatique chaude.',
+        prompt: 'Pixar-style 3D animated adventure feature: heroic stylized characters with appealing proportions, dynamic action poses, sweeping detailed environments, warm adventurous palette (gold, teal, orange), dramatic cinematic lighting with strong rim light, ray-traced reflections, feature-film CGI quality. Not photorealistic, not live action.',
+        tag: 'Pixar-style 3D animated adventure, heroic stylized characters, dynamic poses, warm gold-teal palette, dramatic cinematic rim light, ray-traced reflections, feature-film CGI',
+        negative: 'photorealism, live action, uncanny valley, flat colors, static poses, low-poly, muddy textures'
+    },
+    pixar_conte: {
+        label: '3D Pixar Conte', icon: '📖', render3d: true,
+        short: 'Conte 3D onirique, pastel, lumière volumétrique douce, magie.',
+        prompt: 'Pixar-style 3D animated fairy-tale feature: soft pastel palette, dreamy volumetric light with floating magical particles, whimsical stylized proportions, painterly hand-crafted textures, storybook atmosphere, ornate detailed environments, soft rim lighting, jewel-tone accents, feature-film CGI quality. Not photorealistic, not live action.',
+        tag: 'Pixar-style 3D animated fairy-tale, soft pastel palette, dreamy volumetric magical light, whimsical stylized proportions, painterly textures, storybook atmosphere, feature-film CGI',
+        negative: 'photorealism, live action, horror, gritty, uncanny valley, low-poly, flat lighting'
+    }
+};
+
+function getStylePreset(key) { return STYLE_PRESETS[key] || STYLE_PRESETS.realiste; }
+function getStyleTag() { return getStylePreset(getStyle()).tag; }
+function getStyleNegative() { return getStylePreset(getStyle()).negative; }
+function getStyleRender3d() { return getStylePreset(getStyle()).render3d; }
+
+function updateStyleHint() {
+    const sp = getStylePreset(getStyle());
+    const el = document.getElementById('styleHint');
+    if (!el) return;
+    el.textContent = sp.icon + ' ' + sp.label + ' — ' + sp.short;
+    el.title = sp.prompt;
+}
+
+// ============================================================
+// 1. DOM & ÉTAT
+// ============================================================
+const apiKeyInput = document.getElementById('apiKey');
+const modelSelect = document.getElementById('modelSelect');
+const providerSelect = document.getElementById('providerSelect');
+const providerBadge = document.getElementById('providerBadge');
+const providerHint = document.getElementById('providerHint');
+const ideaInput = document.getElementById('idea');
+const locationInput = document.getElementById('location');
+const plotInput = document.getElementById('plot');
+const styleSelect = document.getElementById('style');
+const pixverseModeSelect = document.getElementById('pixverseMode');
+const seriesMinutesInput = document.getElementById('seriesMinutes');
+const promptsPerEpisodeSelect = document.getElementById('promptsPerEpisode');
+const scenesPerPromptSelect = document.getElementById('scenesPerPrompt');
+const promptDurationInput = document.getElementById('promptDuration');
+const episodesToGenerateInput = document.getElementById('episodesToGenerate');
+const qualitySelect = document.getElementById('quality');
+const motionModeSelect = document.getElementById('motionMode');
+const audioModeSelect = document.getElementById('audioMode');
+const dialogLanguageSelect = document.getElementById('dialogLanguage');
+const generateBtn = document.getElementById('generateBtn');
+const nextBtn = document.getElementById('nextBtn');
+const cancelBtn = document.getElementById('cancelBtn');
+const draftBtn = document.getElementById('draftBtn');
+const analyzeBtn = document.getElementById('analyzeBtn');
+const statusDiv = document.getElementById('status');
+const container = document.getElementById('episodesContainer');
+const exampleSelect = document.getElementById('exampleSelect');
+const loadExampleBtn = document.getElementById('loadExampleBtn');
+const examplePreview = document.getElementById('examplePreview');
+const sessionInfo = document.getElementById('sessionInfo');
+const seriesCalc = document.getElementById('seriesCalc');
+const episodesCalc = document.getElementById('episodesCalc');
+const modeHint = document.getElementById('modeHint');
+const actLegend = document.getElementById('actLegend');
+
+const imageUpload = document.getElementById('imageUpload');
+const uploadArea = document.getElementById('uploadArea');
+const imagePreview = document.getElementById('imagePreview');
+const imageAnalysisResult = document.getElementById('imageAnalysisResult');
+const memoryDisplay = document.getElementById('memoryDisplay');
+const memoryText = document.getElementById('memoryText');
+const memorySource = document.getElementById('memorySource');
+
+// Efface l'analyse d'image mémorisée (nouvelle image, nouvelle session, bouton Oublier)
+function forgetImageMemory() {
+    imageDescription = '';
+    memoryText.textContent = '';
+    memoryDisplay.style.display = 'none';
+    if (typeof updateModeHint === 'function') updateModeHint();
+}
+document.getElementById('forgetImageBtn').addEventListener('click', function() {
+    forgetImageMemory();
+    saveSession();
+    statusDiv.innerHTML = '<div class="status success">🗑️ Image oubliée : les prompts ne l\'utiliseront plus.</div>';
+});
+
+let generatedEpisodes = 0;
+let generatedPrompts = 0;
+let lastPromptSummary = '';
+let lastStorySynthesis = '';
+let lastStoryResume = '';
+let isGenerating = false;
+let draftMode = false;
+let imageDescription = '';
+let uploadedImageData = null;
+let currentAbortController = null;
+
+const SEG_DATA = {};
+
+// ============================================================
+// 1bis. FOURNISSEURS
+// ============================================================
+const PROVIDERS = {
+    zro: {
+        label: 'ZRO (moonmath)',
+        baseUrl: 'https://zro.moonmath.ai/v1',
+        modelsUrl: 'https://zro.moonmath.ai/v1/models',
+        freeModel: 'glm-5.3-flash',
+        hint: 'URL : https://zro.moonmath.ai/v1 — Modèle gratuit : glm-5.3-flash'
+    },
+    agnes: {
+        label: 'Agnes AI',
+        baseUrl: 'https://apihub.agnes-ai.com/v1',
+        modelsUrl: 'https://apihub.agnes-ai.com/v1/models',
+        freeModel: 'agnes-2.5-flash',
+        hint: 'URL : https://apihub.agnes-ai.com/v1 — Modèles : agnes-2.5-flash (gratuit), agnes-3.0-flash'
+    },
+    openrouter: {
+        label: 'OpenRouter',
+        baseUrl: 'https://openrouter.ai/api/v1',
+        modelsUrl: 'https://openrouter.ai/api/v1/models',
+        freeModel: 'openrouter/free',
+        hint: 'URL : https://openrouter.ai/api/v1 — Modèle gratuit : openrouter/free (auto)'
+    },
+    google: {
+        label: 'Google AI Studio',
+        baseUrl: 'https://generativelanguage.googleapis.com/v1beta/openai/',
+        modelsUrl: 'https://generativelanguage.googleapis.com/v1beta/openai/models',
+        freeModel: 'gemini-3.8-flash',
+        hint: 'URL : https://generativelanguage.googleapis.com/v1beta/openai/ — Modèle gratuit : gemini-3.8-flash'
+    },
+    zai: {
+        label: 'Z.ai (GLM)',
+        baseUrl: 'https://api.z.ai/api/paas/v4/',
+        modelsUrl: 'https://api.z.ai/api/paas/v4/models',
+        freeModel: 'glm-5.3',
+        hint: 'URL : https://api.z.ai/api/paas/v4/ — Pas d\'API gratuite (plan payant requis)'
+    },
+    nvidia: {
+        label: 'NVIDIA NIM',
+        baseUrl: 'https://integrate.api.nvidia.com/v1',
+        modelsUrl: 'https://integrate.api.nvidia.com/v1/models',
+        freeModel: 'deepseek-v4-pro',
+        hint: 'URL : https://integrate.api.nvidia.com/v1 — Gratuit 40 RPM : deepseek-v4-pro, glm-5.2, llama-3.3-70b-instruct'
+    }
+};
+
+const KNOWN_MODELS = {
+    zro: ['glm-5.3-flash', 'glm-5.3', 'deepseek-4.1-flash'],
+    agnes: ['agnes-2.5-flash', 'agnes-3.0-flash'],
+    openrouter: ['openrouter/free'],
+    google: ['gemini-3.8-flash'],
+    zai: ['glm-5.3'],
+    nvidia: ['deepseek-v4-pro']
+};
+
+function getProvider() { return providerSelect.value; }
+function getProviderConfig() { return PROVIDERS[getProvider()]; }
+function getBaseUrl() { return getProviderConfig().baseUrl; }
+function getModelsUrl() { return getProviderConfig().modelsUrl; }
+function getChatUrl() { return getBaseUrl().replace(/\/+$/, '') + '/chat/completions'; }
+
+function updateProviderUI() {
+    const cfg = getProviderConfig();
+    providerBadge.textContent = cfg.label;
+    providerHint.textContent = cfg.hint;
+
+    let savedKey = '';
+    try { savedKey = localStorage.getItem('api_key_' + getProvider()) || ''; } catch (e) {}
+    if (savedKey) {
+        apiKeyInput.value = savedKey;
+    } else if (getProvider() === 'zro') {
+        apiKeyInput.value = 'sk-roxZr15alwrhMEBT3UzVOg';
+    } else {
+        apiKeyInput.value = '';
+    }
+
+    let savedModel = '';
+    try { savedModel = localStorage.getItem('model_' + getProvider()) || ''; } catch (e) {}
+
+    const modelsForProvider = KNOWN_MODELS[getProvider()] || [cfg.freeModel];
+
+    modelSelect.innerHTML = '';
+    modelsForProvider.forEach(function(id) {
+        const o = document.createElement('option');
+        o.value = id;
+        o.textContent = (id === cfg.freeModel) ? id + ' (gratuit)' : id;
+        modelSelect.appendChild(o);
+    });
+
+    if (savedModel && modelsForProvider.indexOf(savedModel) !== -1) {
+        modelSelect.value = savedModel;
+    } else {
+        modelSelect.value = cfg.freeModel;
+    }
+}
+
+providerSelect.addEventListener('change', function() {
+    try { localStorage.setItem('provider', getProvider()); } catch (e) {}
+    updateProviderUI();
+    statusDiv.innerHTML = '<div class="status success">✅ Fournisseur : ' + getProviderConfig().label + '</div>';
+});
+
+apiKeyInput.addEventListener('change', function() {
+    try { localStorage.setItem('api_key_' + getProvider(), apiKeyInput.value); } catch (e) {}
+});
+
+modelSelect.addEventListener('change', function() {
+    try { localStorage.setItem('model_' + getProvider(), modelSelect.value); } catch (e) {}
+});
+
+// ============================================================
+// 2. FONCTIONS
+// ============================================================
+function getApiKey() { return apiKeyInput.value.trim(); }
+function getIdea() { return ideaInput.value.trim(); }
+function getLocation() { return locationInput.value.trim(); }
+function getPlot() { return plotInput.value.trim(); }
+
+// Langue des dialogues (le prompt PixVerse reste toujours en anglais)
+const DIALOG_LANGS = {
+    'Français': { upper: 'FRANÇAIS', lower: 'français', en: 'FRENCH',
+        good: 'She whispers: "Cet endroit... c\'est exactement comme je l\'imaginais."',
+        bad: 'She whispers: "This place... it\'s exactly how I imagined it."' },
+    'Anglais': { upper: 'ANGLAIS', lower: 'anglais', en: 'ENGLISH',
+        good: 'She whispers: "This place... it\'s exactly how I imagined it."',
+        bad: 'She whispers: "Cet endroit... c\'est exactement comme je l\'imaginais."' },
+    'Espagnol': { upper: 'ESPAGNOL', lower: 'espagnol', en: 'SPANISH',
+        good: 'She whispers: "Este lugar... es exactamente como lo imaginaba."',
+        bad: 'She whispers: "This place... it\'s exactly how I imagined it."' }
+};
+function getLangInfo(l) { return DIALOG_LANGS[l] || DIALOG_LANGS['Français']; }
+function getStyle() { return styleSelect.value; }
+function getPixverseMode() { return pixverseModeSelect.value; }
+function getSeriesMinutes() { return Math.max(1, parseFloat(seriesMinutesInput.value) || 10); }
+function getPromptsPerEpisode() { return parseInt(promptsPerEpisodeSelect.value) || 5; }
+function getScenesPerPrompt() { return parseInt(scenesPerPromptSelect.value) || 3; }
+function getPromptDuration() { return parseInt(promptDurationInput.value) || 10; }
+function getEpisodeDuration() { return getPromptsPerEpisode() * getPromptDuration(); }
+function getTotalEpisodes() {
+    const seriesSeconds = getSeriesMinutes() * 60;
+    const episodeSeconds = getEpisodeDuration();
+    return Math.max(1, Math.ceil(seriesSeconds / episodeSeconds));
+}
+function getEpisodesToGenerate() { return Math.min(parseInt(episodesToGenerateInput.value) || 1, getTotalEpisodes()); }
+function getQuality() { return draftMode ? '360p' : qualitySelect.value; }
+function getMotionMode() { return motionModeSelect.value; }
+function getAudioMode() { return audioModeSelect.value; }
+function getDialogLanguage() { return dialogLanguageSelect.value; }
+function getModel() { return modelSelect.value; }
+
+function fmtTime(sec) {
+    sec = Math.max(0, Math.round(sec));
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return m + ':' + String(s).padStart(2, '0');
+}
+
+// Calcul des bornes des 3 actes (25% / 50% / 25%)
+function actRanges(totalEpisodes) {
+    if (totalEpisodes <= 1) {
+        return { a1: 1, a2: 1, a3: 1, singleEpisode: true };
+    }
+    if (totalEpisodes === 2) {
+        return { a1: 1, a2: 1, a3: 2, singleEpisode: false };
+    }
+    const a1 = Math.max(1, Math.round(totalEpisodes * 0.25));
+    const a2 = Math.max(a1 + 1, Math.round(totalEpisodes * 0.75));
+    return { a1, a2, a3: totalEpisodes, singleEpisode: false };
+}
+
+// Acte d'un épisode donné
+function actInfo(episodeNum, totalEpisodes) {
+    const ranges = actRanges(totalEpisodes);
+    if (ranges.singleEpisode) {
+        return {
+            idx: 0,
+            label: 'ONE-SHOT — 3 ACTES CONDENSÉS',
+            short: 'One-shot · 3 actes condensés',
+            goal: 'Cet épisode unique doit contenir les 3 actes en accéléré : introduction, développement, conclusion. L\'histoire doit être complète en un seul épisode.',
+            badgeClass: 'act1'
+        };
+    }
+    if (totalEpisodes === 2) {
+        if (episodeNum === 1) {
+            return {
+                idx: 1,
+                label: 'ACTE I + II — INTRODUCTION + DÉVELOPPEMENT',
+                short: 'Acte I+II · Intro + Développement',
+                goal: 'Cet épisode (1/2) installe le monde, le personnage, l\'enjeu ET complique l\'intrigue. Laisse une ouverture pour l\'épisode 2.',
+                badgeClass: 'act1'
+            };
+        }
+        return {
+            idx: 3,
+            label: 'ACTE III — CONCLUSION FINALE',
+            short: 'Acte III · Conclusion finale',
+            goal: 'Cet épisode (2/2) est le DERNIER de la série. Tu DOIS conclure : résolution du conflit, image finale définitive, pas de cliffhanger.',
+            badgeClass: 'act3'
+        };
+    }
+    if (episodeNum <= ranges.a1) {
+        return {
+            idx: 1,
+            label: 'ACTE I — INTRODUCTION',
+            short: 'Acte I · Introduction',
+            goal: 'Installe progressivement le monde, le personnage et l\'enjeu. UN seul petit pas d\'intrigue par épisode, aucune résolution. Laisse une ouverture pour l\'épisode suivant.',
+            badgeClass: 'act1'
+        };
+    }
+    if (episodeNum <= ranges.a2) {
+        return {
+            idx: 2,
+            label: 'ACTE II — DÉVELOPPEMENT',
+            short: 'Acte II · Développement',
+            goal: 'Complique l\'intrigue : un obstacle, une révélation ou un retournement NOUVEAU par épisode, sans boucler le conflit principal. Laisse une ouverture pour l\'épisode suivant.',
+            badgeClass: 'act2'
+        };
+    }
+    return {
+        idx: 3,
+        label: 'ACTE III — CONCLUSION',
+        short: 'Acte III · Conclusion',
+        goal: episodeNum === totalEpisodes
+            ? 'Cet épisode est le DERNIER de la série. Tu DOIS conclure : résolution du conflit principal, image finale définitive, pas de cliffhanger.'
+            : 'Mène vers le climax : le conflit principal éclate et se rapproche de sa résolution. Rassemble les fils de l\'intrigue sans encore conclure.',
+        badgeClass: 'act3'
+    };
+}
+
+// Mise à jour du calcul affiché (durée → nb épisodes, actes)
+function updatePromptsPerEpisodeLabels() {
+    const d = getPromptDuration();
+    Array.prototype.forEach.call(promptsPerEpisodeSelect.options, function(o) {
+        const n = parseInt(o.value);
+        if (n) o.textContent = n + ' (' + (n * d) + ' s)';
+    });
+}
+
+function updateSeriesCalc() {
+    updatePromptsPerEpisodeLabels();
+    const total = getTotalEpisodes();
+    const epDur = getEpisodeDuration();
+    const ranges = actRanges(total);
+
+    if (seriesCalc) {
+        seriesCalc.textContent = getSeriesMinutes() + ' min ÷ ' + epDur + ' s = ' + total + ' épisode' + (total > 1 ? 's' : '');
+    }
+
+    // Met à jour le max du champ "épisodes à générer"
+    episodesToGenerateInput.max = total;
+    if (parseInt(episodesToGenerateInput.value) > total) {
+        episodesToGenerateInput.value = total;
+    }
+    if (episodesCalc) {
+        episodesCalc.textContent = getEpisodesToGenerate() + ' sur ' + total;
+    }
+
+    // Met à jour la légende des actes
+    if (actLegend) {
+        if (ranges.singleEpisode) {
+            actLegend.innerHTML = '<span><i class="a1"></i> One-shot : 3 actes condensés dans 1 épisode</span>';
+        } else if (total === 2) {
+            actLegend.innerHTML = '<span><i class="a1"></i> Acte I+II · épisode 1</span><span><i class="a3"></i> Acte III · épisode 2</span>';
+        } else {
+            actLegend.innerHTML =
+                '<span><i class="a1"></i> Acte I · épisodes 1–' + ranges.a1 + '</span>' +
+                '<span><i class="a2"></i> Acte II · épisodes ' + (ranges.a1 + 1) + '–' + ranges.a2 + '</span>' +
+                '<span><i class="a3"></i> Acte III · épisodes ' + (ranges.a2 + 1) + '–' + ranges.a3 + '</span>';
+        }
+    }
+}
+
+function updateModeHint() {
+    const mode = getPixverseMode();
+    if (mode === 'image2video') {
+        modeHint.textContent = 'Image-to-Video : PixVerse voit ton image de référence. Le personnage n\'est jamais décrit physiquement, image analysée ou non.';
+    } else {
+        modeHint.textContent = imageDescription
+            ? 'Text-to-Video : PixVerse ne voit aucune image. Le personnage est décrit d\'après l\'image analysée.'
+            : 'Text-to-Video : PixVerse ne voit aucune image et aucune image n\'est analysée. Le LLM invente le personnage.';
+    }
+}
+
+function esc(s) {
+    if (s === null || s === undefined) return '';
+    return String(s).replace(/[&<>"']/g, function(c) {
+        return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+}
+
+function ensureQuoted(text) {
+    if (!text) return text;
+    let t = String(text).trim();
+    if (t.startsWith('"') && t.endsWith('"')) return t;
+    return '"' + text + '"';
+}
+
+function validateInputs() {
+    const pp = getPromptsPerEpisode();
+    if (pp < 2 || pp > 6) return 'Prompts par épisode doit être entre 2 et 6.';
+    const sp = getScenesPerPrompt();
+    if (sp < 2 || sp > 6) return 'Scènes par prompt doit être entre 2 et 6.';
+    const pd = getPromptDuration();
+    if (pd < 5 || pd > 30) return 'Durée par prompt doit être entre 5 et 30 s.';
+    const sm = getSeriesMinutes();
+    if (sm < 1 || sm > 600) return 'Durée totale doit être entre 1 et 600 minutes.';
+    const eg = getEpisodesToGenerate();
+    if (eg < 1 || eg > getTotalEpisodes()) return 'Épisodes à générer doit être entre 1 et ' + getTotalEpisodes() + '.';
+    if (!getIdea()) return 'Veuillez saisir une idée.';
+    if (!getApiKey()) return 'Veuillez entrer votre clé API.';
+    return null;
+}
+
+// Vérifie si un prompt respecte les contraintes (scènes + dialogues)
+// Ouverture de la série (épisode 1, prompt 1) : scène 1 = plan d'établissement sans dialogue
+const OPENING_MIN_DIALOGUES = 1;
+function isOpeningPrompt(ep, pr) { return ep === 1 && pr === 1; }
+function minDialoguesFor(ep, pr) { return isOpeningPrompt(ep, pr) ? OPENING_MIN_DIALOGUES : 2; }
+
+function checkPromptConstraints(data, expectedScenes, minDialogues) {
+    if (!minDialogues) minDialogues = 2;
+    const result = { ok: true, reasons: [] };
+
+    const sceneCount = data && data.scenes ? data.scenes.length : 0;
+    if (sceneCount !== expectedScenes) {
+        result.ok = false;
+        result.reasons.push('scènes : ' + sceneCount + ' (attendu ' + expectedScenes + ')');
+    }
+
+    const scenesWithDialogue = data && data.scenes
+        ? data.scenes.filter(function(s) { return s.dialogue && String(s.dialogue).trim() !== ''; }).length
+        : 0;
+    if (scenesWithDialogue < minDialogues) {
+        result.ok = false;
+        result.reasons.push('dialogues : ' + scenesWithDialogue + ' scène(s) avec dialogue (min ' + minDialogues + ')');
+    }
+
+    return result;
+}
+
+// ============================================================
+// 3. EXEMPLES
+// ============================================================
+const EXEMPLES = {
+    pilote: "Un pilote dans un cockpit futuriste, lumières bleues, concentration.",
+    detective: "Un détective dans une ruelle nocturne, pluie, néons rouges, marche lente, tension.",
+    guerriere: "Une guerrière dans un désert brûlant, vent fort, manteau qui flotte, détermination.",
+    astronaute: "Un astronaute sur une lune violette, silence, marche lente, mystère.",
+    cowboy: "Un cow-boy dans une ville fantôme, poussière, regard fixe, suspense.",
+    elfe: "Une elfe dans une forêt ancienne, lumière dorée, marche lente, magie.",
+    phare: "Un gardien de phare reçoit un signal radio inattendu, nuit, vent, tension.",
+    chat_chien: "Un chat errant rencontre un chien dans une ruelle, ils se méfient puis s'approchent."
+};
+
+exampleSelect.addEventListener('change', function() {
+    const key = this.value;
+    if (key && EXEMPLES[key]) {
+        examplePreview.textContent = EXEMPLES[key];
+        examplePreview.style.color = '#e2e8f0';
+    } else {
+        examplePreview.textContent = 'Aperçu de l\'idée...';
+        examplePreview.style.color = '#94a3b8';
+    }
+});
+
+loadExampleBtn.addEventListener('click', function() {
+    const key = exampleSelect.value;
+    if (!key || !EXEMPLES[key]) {
+        statusDiv.innerHTML = '<div class="status error">❌ Sélectionnez une idée.</div>';
+        return;
+    }
+    if (ideaInput.value.trim() && ideaInput.value.trim() !== EXEMPLES[key]) {
+        if (!confirm('Remplacer l\'idée actuelle par l\'exemple sélectionné ?')) return;
+    }
+    ideaInput.value = EXEMPLES[key];
+    statusDiv.innerHTML = '<div class="status success">✅ Idée chargée !</div>';
+});
+
+// ============================================================
+// 4. UPLOAD IMAGE
+// ============================================================
+function handleImageFile(file) {
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function(event) {
+        uploadedImageData = event.target.result;
+        imagePreview.innerHTML = '<img src="' + uploadedImageData + '" alt="Image">';
+        analyzeBtn.disabled = false;
+        analyzeBtn.textContent = '🔍 Analyser l\'image';
+        imageAnalysisResult.style.display = 'none';
+        if (imageDescription) {
+            forgetImageMemory();
+            saveSession();
+            statusDiv.innerHTML = '<div class="status warning">📸 Nouvelle image : l\'ancienne analyse est oubliée. Clique sur « Analyser l\'image » pour mémoriser celle-ci.</div>';
+        }
+    };
+    reader.readAsDataURL(file);
+}
+
+imageUpload.addEventListener('change', function(e) { handleImageFile(e.target.files[0]); });
+
+uploadArea.addEventListener('dragover', function(e) {
+    e.preventDefault();
+    uploadArea.style.borderColor = '#facc15';
+    uploadArea.style.background = '#1f2d45';
+});
+uploadArea.addEventListener('dragleave', function(e) {
+    e.preventDefault();
+    uploadArea.style.borderColor = '#2a3a5a';
+    uploadArea.style.background = '#1a253a';
+});
+uploadArea.addEventListener('drop', function(e) {
+    e.preventDefault();
+    uploadArea.style.borderColor = '#2a3a5a';
+    uploadArea.style.background = '#1a253a';
+    handleImageFile(e.dataTransfer.files[0]);
+});
+
+// ============================================================
+// 5. ANALYSE IMAGE
+// ============================================================
+analyzeBtn.addEventListener('click', async function() {
+    const apiKey = getApiKey();
+    if (!apiKey) { statusDiv.innerHTML = '<div class="status error">❌ Veuillez entrer votre clé API.</div>'; return; }
+    if (!uploadedImageData) { statusDiv.innerHTML = '<div class="status error">❌ Veuillez d\'abord uploader une image.</div>'; return; }
+
+    analyzeBtn.disabled = true;
+    analyzeBtn.textContent = '⏳ Analyse...';
+    statusDiv.innerHTML = '<div class="status loading">🔍 Analyse de l\'image en cours...</div>';
+
+    const controller = new AbortController();
+    const timeoutId = setTimeout(function() { controller.abort(); }, 60000);
+
+    try {
+        const visionPrompt = `Analyze this image in detail. Describe:
+- The character's appearance (age, hair, eyes, clothing, posture)
+- Any weapon or item they are holding (be precise: type, color, position)
+- The environment and lighting
+- Any notable expression or action
+Use a single paragraph in English, concise but detailed. This description will be used as a visual memory for generating video prompts.`;
+
+        const response = await fetch(getChatUrl(), {
+            method: 'POST',
+            headers: { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                model: getModel(),
+                messages: [{
+                    role: 'user',
+                    content: [
+                        { type: 'text', text: visionPrompt },
+                        { type: 'image_url', image_url: { url: uploadedImageData } }
+                    ]
+                }],
+                temperature: 0.5,
+                max_tokens: 500
+            }),
+            signal: controller.signal
+        });
+
+        clearTimeout(timeoutId);
+
+        if (!response.ok) {
+            const errText = await response.text();
+            throw new Error('Erreur API (' + response.status + ') : ' + errText);
+        }
+        const data = await response.json();
+        const textContent = data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
+        if (!textContent) throw new Error('Réponse vide ou format inattendu.');
+
+        imageDescription = textContent.trim();
+        memorySource.textContent = '(image analysée, utilisée dans les prompts)';
+        updateModeHint();
+        memoryText.textContent = imageDescription;
+        memoryDisplay.style.display = 'block';
+        imageAnalysisResult.style.display = 'block';
+        imageAnalysisResult.innerHTML = '✅ Image analysée et mémorisée !';
+        generateBtn.disabled = false;
+        analyzeBtn.disabled = false;
+        analyzeBtn.textContent = '🔍 Ré-analyser';
+        statusDiv.innerHTML = '<div class="status success">✅ Image analysée avec succès !</div>';
+    } catch (err) {
+        clearTimeout(timeoutId);
+        const msg = err.name === 'AbortError' ? 'Timeout (60 s) — réessayez.' : err.message;
+        statusDiv.innerHTML = '<div class="status error">❌ Erreur : ' + esc(msg) + '</div>';
+        analyzeBtn.disabled = false;
+        analyzeBtn.textContent = '🔍 Analyser l\'image';
+    }
+});
+
+// ============================================================
+// 6. BUILD PROMPT
+// ============================================================
+function buildPrompt(episodeNumber, totalEpisodes, promptNumber, promptsPerEpisode, scenesCount, idea, style, promptDuration, previousSummary, dialogLang, motionMode, audioMode, location, plot, imageDesc, synthesis, history, retryCount) {
+    const episodeDuration = promptsPerEpisode * promptDuration;
+    const perScene = (promptDuration / scenesCount).toFixed(1);
+    const sp = getStylePreset(style);
+    const styleTag = sp.tag;
+    const styleNegative = sp.negative;
+    const render3d = sp.render3d;
+    const hasImage = imageDesc && imageDesc.trim().length > 0;
+    const pixverseMode = getPixverseMode();
+    const isImage2Video = pixverseMode === 'image2video';
+    const isOpening = isOpeningPrompt(episodeNumber, promptNumber);
+    const isSetup = episodeNumber === 1 && promptNumber === 2 && promptsPerEpisode >= 3;
+    const dlgRule = isOpening
+        ? 'AU MOINS ' + OPENING_MIN_DIALOGUES + ' dialogue (scène 1 = plan d\'établissement SANS dialogue, puis dialogue(s) naturel(s) dans les scènes suivantes, 1 par scène max)'
+        : 'AU MOINS 2 dialogues distincts, répartis sur AU MOINS 2 scènes différentes';
+    const act = actInfo(episodeNumber, totalEpisodes);
+    const L = getLangInfo(dialogLang);
+    const ranges = actRanges(totalEpisodes);
+    const epStartTime = (episodeNumber - 1) * episodeDuration;
+    const epEndTime = episodeNumber * episodeDuration;
+    const seriesTotalSeconds = totalEpisodes * episodeDuration;
+
+    let context = previousSummary ?
+        '- Continuity from previous prompt (last frame) : "' + previousSummary + '"\nEnsure perfect continuity.' :
+        (isOpening ? '- FIRST PROMPT OF THE SERIES : opening sequence (see OUVERTURE DE LA SÉRIE).' : '- First prompt of the episode.');
+
+    let locationBlock = location ? '\n- Setting : ' + location : '';
+    let plotBlock = plot ? '\n- INTRIGUE IMPOSÉE (fil rouge de toute la série) : ' + plot : '';
+    let memoryBlock = hasImage ? '\n- VISUAL MEMORY (from the reference image) : ' + imageDesc : '';
+
+    let audioInstruction = '';
+    if (audioMode === 'Auto Sound') audioInstruction = 'Include diegetic sound cues with spatialization. No music unless specified.';
+    else if (audioMode === 'None') audioInstruction = 'No music. Minimal ambient sound. Dialogues are still required (minimum 2).';
+    else audioInstruction = 'Audio will be described manually with spatialization.';
+
+    let motionInstruction = motionMode === 'Fast' ?
+        'Motion: fast, dynamic action, high energy, quick camera moves.' :
+        'Motion: normal, natural pace, stable camera.';
+
+    const styleBlock =
+        '🎨 STYLE VISUEL — IDENTIQUE ET OBLIGATOIRE SUR TOUS LES PROMPTS (aucune variation, aucun mélange de styles) :\n' +
+        '- Style choisi par le réalisateur : ' + sp.label + '\n' +
+        '- Descriptif de rendu complet (guide de mise en scène, en anglais) : "' + sp.prompt + '"\n' +
+        '- TAG À RECOPIER MOT POUR MOT AU TOUT DÉBUT DE "prompt_pixverse" : "' + styleTag + '"\n' +
+        (render3d
+            ? '- FILM D\'ANIMATION 3D : les personnages sont des modèles CGI stylisés, les décors sont construits (virtual set), la lumière est calculée (GI, réflections, subsurface). Ne décris JAMAIS de peau humaine photoréaliste ni de prise de vue réelle.\n'
+            : '- Rendu de prise de vue réelle : matière, lumière et optique doivent rester crédibles.\n') +
+        '- INTERDIT DANS TOUS LES PROMPTS (negative prompt) : ' + styleNegative + '\n' +
+        '- Le tag de style est répété à l\'identique à chaque prompt pour garantir la cohérence visuelle de la série complète.';
+
+    // Règle 69 conditionnelle selon le mode PixVerse
+    let imageRule = '';
+    let styleImageRule = '';
+
+    if (isImage2Video) {
+        // Image-to-Video : l'utilisateur met une image de référence dans PixVerse → Règle 69 ACTIVE, analysée ou non
+        imageRule = '⚠️ RÈGLE 69 (OBLIGATOIRE) : UNE IMAGE DE RÉFÉRENCE EST FOURNIE À PIXVERSE. NE PAS décrire le personnage (sauf pour les vêtements si nécessaire). PixVerse voit déjà le personnage.' +
+            (hasImage ? '' :
+            '\n- L\'image n\'a PAS été analysée dans l\'app : tu ne connais PAS l\'apparence du personnage. N\'invente AUCUN détail physique (visage, cheveux, âge, morphologie, couleur de peau) ni aucun vêtement. Désigne-le simplement ("the woman", "the man", "the character"...) selon l\'idée.' +
+            '\n- Dans "resume_fin", pour les vêtements, écris : "vêtements identiques à l\'image de référence", sauf changement provoqué par une action visible.');
+        if (render3d) {
+            styleImageRule = '\n⚠️ RÈGLE STYLE + IMAGE (OBLIGATOIRE) :\n' +
+                '- L\'image de référence sert UNIQUEMENT pour : identité du personnage, vêtements, composition.\n' +
+                '- Le RENDU FINAL doit être en ' + sp.label + ' (stylisé, CGI). NE PAS conserver les textures photoréalistes de l\'image.\n' +
+                '- Dans "prompt_pixverse", écrire explicitement : "Re-render in ' + sp.label + ' style, stylized proportions, not photorealistic."\n';
+        } else {
+            styleImageRule = '\n⚠️ RÈGLE STYLE + IMAGE : l\'image sert de référence d\'identité. Conserver le rendu photoréaliste/cinéma du style ' + sp.label + '.\n';
+        }
+    } else if (hasImage && !isImage2Video) {
+        // Text-to-Video : PixVerse ne voit PAS l'image → Règle 69 DÉSACTIVÉE, description OBLIGATOIRE
+        imageRule = '⚠️ RÈGLE 69 DÉSACTIVÉE (MODE TEXT-TO-VIDEO + IMAGE ANALYSÉE) : PixVerse NE VOIT PAS l\'image de référence. ' +
+            'Tu DOIS décrire le personnage EN DÉTAIL dans "prompt_pixverse" (apparence, vêtements, coiffure, yeux, etc.) ' +
+            'en te basant sur la VISUAL MEMORY ci-dessous. Le prompt doit être AUTO-SUFFISANT : PixVerse doit pouvoir générer le personnage à partir du seul texte.';
+        styleImageRule = '\n⚠️ RÈGLE STYLE + IMAGE (TEXT-TO-VIDEO) :\n' +
+            '- L\'image de référence sert UNIQUEMENT pour : identité du personnage, vêtements, composition.\n' +
+            '- Le personnage DOIT être décrit dans le prompt (puisque PixVerse ne voit pas l\'image).\n' +
+            '- Le RENDU FINAL doit être en ' + sp.label + '.\n';
+    } else {
+        // Pas d'image du tout
+        imageRule = '✅ AUCUNE image (Text-to-Video sans image analysée). Tu peux décrire librement le personnage, et tu dois le décrire de façon identique d\'un prompt à l\'autre.';
+    }
+
+    const scenesConstraint =
+        '\n⚠️ NOMBRE DE SCÈNES IMPOSÉ (OBLIGATOIRE) :\n' +
+        '- Ce prompt DOIT contenir EXACTEMENT ' + scenesCount + ' scènes. Ni plus, ni moins.\n' +
+        '- La durée totale du prompt est de ' + promptDuration + ' secondes, répartie sur les ' + scenesCount + ' scènes (environ ' + perScene + 's par scène, mais tu peux ajuster légèrement selon l\'action).\n' +
+        '- Le champ "scenes" du JSON DOIT avoir exactement ' + scenesCount + ' entrées (id: 1 à ' + scenesCount + ').\n' +
+        '- Le champ "scenes_count" du JSON DOIT valoir ' + scenesCount + '.\n';
+
+    const dialoguesConstraint = isOpening
+        ? '\n⚠️ DIALOGUES — PROMPT D\'OUVERTURE (OBLIGATOIRE) :\n' +
+          '- La scène 1 (plan d\'établissement) n\'a PAS de dialogue : "dialogue": "".\n' +
+          '- AU MOINS ' + OPENING_MIN_DIALOGUES + ' dialogue naturel dans les scènes suivantes (le personnage se parle à lui-même, au téléphone, à un animal, à la radio...), 1 par scène maximum.\n' +
+          '- Le tableau global "dialogues" contient ces dialogues.\n' +
+          (retryCount && retryCount > 0
+              ? '\n⚠️⚠️ ATTENTION : la génération précédente n\'a PAS respecté les contraintes (scènes ou dialogues). Respecte-les cette fois.\n'
+              : '')
+        :
+        '\n⚠️ DIALOGUES — MINIMUM 2 PAR PROMPT, SUR 2 SCÈNES DIFFÉRENTES (OBLIGATOIRE) :\n' +
+        '- Chaque prompt DOIT contenir AU MOINS 2 dialogues distincts.\n' +
+        '- Les 2 dialogues doivent être placés dans AU MOINS 2 scènes DIFFÉRENTES (champ "dialogue" de chaque scène).\n' +
+        '- Une scène sans dialogue doit avoir "dialogue": "" (chaîne vide).\n' +
+        '- Ne JAMAIS mettre 2 dialogues dans la même scène.\n' +
+        '- Ne JAMAIS renvoyer un prompt avec 0 ou 1 seul dialogue. C\'est INTERDIT.\n' +
+        '- Le tableau global "dialogues" du JSON doit contenir AU MOINS 2 entrées, correspondant aux dialogues des scènes.\n' +
+        (retryCount && retryCount > 0
+            ? '\n⚠️⚠️ ATTENTION : la génération précédente n\'a PAS respecté cette règle (scènes incorrectes ou moins de 2 dialogues sur 2 scènes). Tu DOIS respecter les contraintes cette fois. C\'est un échec critique sinon.\n'
+            : '');
+
+    // Bloc OUVERTURE : un vrai film installe le monde et le personnage avant l'action
+    let openingBlock = '';
+    if (isOpening) {
+        openingBlock =
+            '\n🎬 OUVERTURE DE LA SÉRIE — PREMIER PROMPT (OBLIGATOIRE) :\n' +
+            '- Ce prompt est la toute première image de la série. Un vrai film ne commence PAS par l\'action : il installe d\'abord le MONDE, puis le PERSONNAGE dans son quotidien.\n' +
+            '- Ici, « faire avancer l\'histoire » = installer le monde et le personnage. PAS de danger, de combat ni de rebondissement. Au maximum un léger indice de ce qui va venir dans la dernière scène.\n' +
+            '- SCÈNE 1 = PLAN D\'ÉTABLISSEMENT, sans dialogue : un plan large qui situe le lieu, l\'époque et l\'ambiance (selon l\'idée : vue aérienne de drone sur une ville, paysage, vaisseau dans l\'espace, village, forêt...). Musique d\'ouverture qui donne le ton de la série.\n' +
+            '- SCÈNES SUIVANTES = ENTRÉE DANS LE QUOTIDIEN DU PERSONNAGE PRINCIPAL, dans SON lieu (chambre, bureau, atelier, cockpit, campement...) : un moment ordinaire et crédible (se réveiller, se lever, se faire un café, se préparer, travailler...).\n' +
+            '- TRANSITION FLUIDE : on passe logiquement du plan d\'établissement au personnage (ex. la caméra descend vers un immeuble, puis on retrouve le personnage à l\'intérieur).\n' +
+            '- STORYTELLING PAR LE DÉCOR : place des objets et détails qui révèlent QUI est le personnage (métier, passé, personnalité) sans l\'expliquer. Ex. pour une archéologue : cartes anciennes au mur, fragments de poteries, chapeau usé, photos de fouilles. Ces détails doivent être lisibles dans des plans moyens ou larges (Règle 77 : pas de gros plan).\n' +
+            '- ADAPTE cette ouverture à l\'idée, au lieu, à l\'époque et au style choisis. Les exemples ci-dessus ne sont que des exemples : invente l\'ouverture la plus juste pour CETTE histoire.\n' +
+            (isImage2Video
+                ? '- MODE IMAGE-TO-VIDEO : la vidéo part de l\'image de référence. La scène 1 commence sur cette composition puis la caméra recule ou s\'élève pour révéler le lieu (au lieu d\'un plan aérien sans le personnage).\n'
+                : '');
+    } else if (isSetup) {
+        openingBlock =
+            '\n🎬 INSTALLATION — SUITE DE L\'OUVERTURE (OBLIGATOIRE) :\n' +
+            '- Continue de présenter le personnage dans son quotidien et son environnement (habitudes, relations, métier), avec des détails de décor qui le caractérisent.\n' +
+            '- Vers la fin, introduis un premier élément perturbateur discret (un appel, une lettre, un bruit, une rencontre...) qui lancera l\'intrigue au prompt suivant.\n';
+    }
+
+    // Bloc ACTE GLOBAL
+    const actBlock =
+        '\n📺 STRUCTURE EN 3 ACTES (OBLIGATOIRE) :\n' +
+        '- Série : "' + idea + '" — durée totale : ' + getSeriesMinutes() + ' minutes (' + fmtTime(seriesTotalSeconds) + ')\n' +
+        '- Nombre total d\'épisodes de la série : ' + totalEpisodes + '\n' +
+        '- Découpage des actes : Acte I (épisodes 1–' + ranges.a1 + '), Acte II (épisodes ' + (ranges.a1 + 1) + '–' + ranges.a2 + '), Acte III (épisodes ' + (ranges.a2 + 1) + '–' + ranges.a3 + ')\n' +
+        '- ÉPISODE ACTUEL : ' + episodeNumber + '/' + totalEpisodes + ' — ' + act.label + '\n' +
+        '- Timecode de cet épisode : ' + fmtTime(epStartTime) + ' → ' + fmtTime(epEndTime) + ' sur ' + fmtTime(seriesTotalSeconds) + '\n' +
+        '- OBJECTIF DE L\'ACTE : ' + act.goal + '\n' +
+        (episodeNumber === totalEpisodes && totalEpisodes > 1
+            ? '- ⚠️⚠️ C\'EST LE DERNIER ÉPISODE DE LA SÉRIE. Tu DOIS conclure : résolution du conflit principal, image finale définitive, pas de cliffhanger, pas de "à suivre".\n'
+            : '- ⚠️ Ce n\'est PAS le dernier épisode. Tu DOIS laisser une ouverture pour l\'épisode suivant (suspense, question non résolue, fil narratif en cours). Ne conclus PAS l\'histoire.\n');
+
+    let storyBlock = '';
+    if (synthesis) storyBlock += 'SYNTHÈSE GLOBALE DEPUIS LE DÉBUT : ' + synthesis + '\n';
+    const recent = (history || []).slice(-6);
+    if (recent.length) {
+        storyBlock += 'DERNIERS PROMPTS :\n' + recent.map(function(e) {
+            return 'Prompt ' + e.n + ' : ' + e.t;
+        }).join('\n');
+    }
+    if (!storyBlock) {
+        storyBlock = (episodeNumber > 1 || promptNumber > 1)
+            ? 'Aucun résumé fourni : reprends l\'histoire au prompt actuel en restant cohérent avec la continuité visuelle.'
+            : 'Aucun prompt précédent : c\'est le tout début de l\'histoire.';
+    }
+
+    return `You are a visionary film director — Spielberg + Cameron + Nolan + Deakins + Williams + Kahn.
+
+🎯 OBJECTIF GLOBAL : Tu dois créer une SÉRIE de ${totalEpisodes} épisodes. Chaque épisode dure ${episodeDuration} secondes et est découpé en ${promptsPerEpisode} prompts de ${promptDuration} secondes chacun. Chaque prompt est découpé en ${scenesCount} scènes. La série complète suit une structure en 3 actes calculée sur la durée totale (${getSeriesMinutes()} minutes). L'histoire doit avancer de façon cohérente d'un prompt à l'autre, et d'un épisode à l'autre. Chaque prompt doit FAIRE AVANCER l'intrigue : jamais de répétition, jamais de surplace.
+
+🎬 RÈGLE 67 – RÉALISATEUR UNIVERSEL :
+- L'idée de l'utilisateur EST le sujet. Tu l'enrichis.
+- Le nom du personnage est adapté au sujet. NE JAMAIS forcer un nom ou un lieu.
+
+${styleBlock}
+${styleImageRule}
+${imageRule}
+${scenesConstraint}
+${dialoguesConstraint}
+${actBlock}
+${openingBlock}
+
+⚠️ LANGUE (OBLIGATOIRE) :
+- "prompt_pixverse" est TOUJOURS rédigé en ANGLAIS (actions, caméra, lumière, sons).
+- SEULS les dialogues (le texte entre guillemets) sont en ${L.upper}, partout : scènes, "dialogues", "voix_haute" et "prompt_pixverse".
+- Aucune autre langue n'est autorisée pour les dialogues.
+- L'utilisateur a sélectionné la langue : ${dialogLang}.
+- Exemple correct dans prompt_pixverse : ${L.good}
+- Exemple incorrect : ${L.bad}
+
+⚠️ RÈGLE 77 – PLANS AUTORISÉS UNIQUEMENT (OBLIGATOIRE) :
+- Utilise UNIQUEMENT ces types de plans : "medium shot", "wide shot", "full shot".
+- Les plans suivants sont STRICTEMENT INTERDITS : "close-up", "extreme close-up", "medium close-up", "tight shot", "insert shot", "detail shot", "macro", "gros plan", "plan rapproché", "plan serré". Le visage ne doit jamais remplir le cadre.
+- N'écris JAMAIS les mots "close-up" ou "gros plan" dans le prompt final, même pour les interdire : écris seulement "Use only medium, wide, or full shots."
+- Dans le prompt final, ajoute TOUJOURS cette phrase exacte : "Use only medium, wide, or full shots."
+- Cette règle est ABSOLUE.
+
+⚠️ RÈGLE 75 – DESCRIPTION COMPLÈTE DES VÊTEMENTS DANS LE RESUME_FIN :
+- Le champ "resume_fin" doit décrire le personnage COMPLET, même si le plan ne montre pas tout.
+- Obligatoire : vêtements (haut + bas + chaussures), arme, accessoires, coiffure.
+- Le prompt suivant doit reprendre ces vêtements pour le personnage.
+
+⚠️ RÈGLE 72 – SYNCHRO LABIALE (libre et créative) :
+- Dialogues : ${dlgRule} (voir règle DIALOGUES), 1 par scène maximum. Le modèle peut en ajouter si l'action le justifie.
+- Chaque dialogue doit être audible et synchronisé avec le mouvement des lèvres.
+- La caméra doit être STABLE pendant le dialogue.
+- Les lèvres doivent être VISIBLES dans le cadre.
+
+⚠️ DIRECTIVE DIALOGUES – STYLE SCÉNARISTE (OBLIGATOIRE) :
+- Les dialogues doivent avoir du SOUS‑TEXTE : le personnage ne dit jamais exactement ce qu'il pense.
+- Utilise des NON‑DITS : des silences, des regards, des gestes qui parlent plus que les mots.
+- Chaque personnage a une VOIX UNIQUE : vocabulaire, longueur des phrases, tonalité.
+- Évite les dialogues "explicatifs" (qui décrivent ce qu'on voit à l'écran).
+- Privilégie les répliques COURTES et INCISIVES (max 10 mots sauf exception).
+- Un bon dialogue de film, c'est 70 % de sous‑texte, 30 % de texte.
+- Inspirez‑vous du style de : Quentin Tarantino (répartie), Aaron Sorkin (rythme), ou Céline Sciamma (intimité).
+
+⚠️ RÈGLE 71 – TIR UNIQUEMENT SUR INSTRUCTION EXPLICITE :
+- Pour ÉVITER un tir : ajouter en DÉBUT de prompt : "NO shot. Finger off trigger."
+- Pour DÉCLENCHER un tir : écrire : "She fires once, the gunshot echoing 25m away."
+- Si le personnage a une arme mais ne tire pas, la mention "NO shot. Finger off trigger." DOIT apparaître dans le prompt final.
+- Ne jamais décrire un tir sans cette instruction explicite.
+
+⚠️ RÈGLE 70 – TIR ET DÉTONATION (si tir souhaité) :
+- Isoler le tir dans une phrase séparée.
+- Structure : pause → action de tir → son de détonation.
+
+⚠️ RÈGLE 73 – CONTINUITÉ ULTRA‑PRÉCISE :
+- Le champ "resume_fin" doit décrire la DERNIÈRE IMAGE comme une PHOTO.
+- Obligatoire : position, regard, arme, lumière, plan.
+- INCLURE LA DESCRIPTION COMPLÈTE DES VÊTEMENTS (Règle 75).
+
+⚠️ RÈGLE 78 – CONTINUITÉ DES OBJETS ET DES ARMES (OBLIGATOIRE) :
+- Le "resume_fin" doit contenir "OBJETS ET ARMES (état exact)" : chaque objet et chaque arme avec son état et sa position.
+- Le prompt suivant commence avec EXACTEMENT ces objets dans cet état.
+- Un objet ou une arme ne change d'état que par une ACTION visible décrite dans le prompt.
+- Jamais d'arme ou d'étui vide sans explication.
+
+⚠️ BIBLE DU RÉALISME – COMPRÉHENSION DU MONDE PHYSIQUE (20 RÈGLES OBLIGATOIRES) :
+1. Les objets ne disparaissent pas, n'apparaissent pas, ne se déplacent pas tout seuls. Toute interaction doit être décrite.
+2. Les personnages se déplacent de manière réaliste : marchent, courent, se baissent, se relèvent. Aucun mouvement instantané.
+3. Les mains et les objets interagissent physiquement : toucher, saisir, tenir, lâcher.
+4. Les portes s'ouvrent et se ferment : un personnage doit pousser, tirer, tourner la poignée.
+5. Les vêtements restent identiques d'un prompt à l'autre, sauf action explicite.
+6. La lumière est cohérente : source identifiable, évolution justifiée.
+7. Les objets importants restent visibles et cohérents dans leur position.
+8. Les personnages respirent : souffle, émotion, fatigue visibles ou audibles.
+9. La gravité existe : les objets tombent, les vêtements pendent, les corps s'appuient.
+10. Les transitions sont logiques : si un personnage est assis, il se lève avant de se déplacer.
+11. CAUSALITÉ : toute action a une conséquence visible ou audible.
+12. TEMPS : les actions ont une durée.
+13. LIMITES CORPORELLES : pas de mur traversé, pas de flottement.
+14. CONTINUITÉ SPATIALE : les lieux sont connectés logiquement.
+15. PHYSIQUE DES SONS : source identifiable et distance spatiale (ex. "15m à gauche").
+16. INTERACTIONS SOCIALES : regards, réponses, jamais deux voix en même temps.
+17. POIDS DES OBJETS : un objet lourd demande un effort visible.
+18. OMBRES ET REFLETS : cohérents avec la source lumineuse.
+19. MÉTÉO : pas de changement brutal sans raison.
+20. ÉMOTIONS PHYSIQUES : tremblements, rougeur, larmes, respiration.
+
+---
+CONTEXT :
+- Series : "${idea}"
+- Visual style : "${sp.label}" — ${sp.short}
+- STYLE TAG (à placer AU TOUT DÉBUT de prompt_pixverse, en anglais, sans le modifier) : ${styleTag}
+- MODE PIXVERSE : ${pixverseMode === 'image2video' ? 'Image-to-Video (image fournie à PixVerse)' : 'Text-to-Video (prompt seul)'}
+${locationBlock}${plotBlock}
+${memoryBlock}
+- EPISODE ${episodeNumber}/${totalEpisodes} — ${act.label} — duration : ${episodeDuration} seconds (${promptsPerEpisode} prompts × ${promptDuration}s)
+- Timecode : ${fmtTime(epStartTime)} → ${fmtTime(epEndTime)} sur ${fmtTime(seriesTotalSeconds)}
+- CURRENT PROMPT : ${promptNumber}/${promptsPerEpisode} of this episode
+- Prompt duration : ${promptDuration} seconds
+- Scenes per prompt : ${scenesCount} scenes (total ${promptDuration}s, environ ${perScene}s par scène)
+- MINIMUM DIALOGUES : ${dlgRule} (OBLIGATOIRE)
+- Motion mode : ${motionMode} (${motionInstruction})
+- Audio mode : ${audioMode} (${audioInstruction})
+${context}
+- AUDIO : ${audioInstruction}
+- HISTOIRE RACONTÉE JUSQU'ICI :
+${storyBlock}
+
+RESPONSABILITÉS :
+1. Crée un PROMPT COMPLET pour PixVerse : scénario, mise en scène, photographie, musique, dialogues, sons, prompt PixVerse.
+2. Write each scene with : action, camera, dialogue (with tonalité), sound.
+3. Pour chaque dialogue, APPLIQUER LA RÈGLE 72.
+4. Include "The same [objet] remains visible throughout, never changing shape or color."
+5. Include spatialized distances for sounds.
+6. Include "NO shot. Finger off trigger." if aiming but no shooting.
+7. APPLIQUER LA RÈGLE 73 + 75 pour "resume_fin".
+8. APPLIQUER LA RÈGLE 77 : INTERDICTION DES GROS PLANS.
+8bis. APPLIQUER LA RÈGLE 78 : objets et armes cohérents.
+9. APPLIQUER LA RÈGLE DE LANGUE : prompt_pixverse en ANGLAIS, TOUS les dialogues en ${L.upper}.
+10. Les dialogues du tableau sont affichés avec « » ; dans le prompt final, utilisez des guillemets doubles " ".
+11. APPLIQUER LA BIBLE DU RÉALISME (20 règles physiques).
+12. APPLIQUER LE STYLE VISUEL (${sp.label}) : recopie le STYLE TAG EN ANGLAIS au TOUT DÉBUT de "prompt_pixverse", à l'identique, à chaque prompt. Aucune variation de style, aucune mention des éléments interdits (${styleNegative}).
+13. PROGRESSION NARRATIVE : prolonge l'HISTOIRE RACONTÉE JUSQU'ICI sans la répéter, renseigne "resume_histoire" (2 phrases max) et mets à jour "synthese_histoire" (synthèse cumulative de TOUTE la série depuis le début, 5 phrases max : personnages, enjeu, relations, secrets, objets clés).
+14. NOMBRE DE SCÈNES : EXACTEMENT ${scenesCount} scènes dans le JSON (scenes_count = ${scenesCount}).
+15. DIALOGUES : ${dlgRule} (champ "dialogue" de chaque scène).
+16. ACTE GLOBAL : respecte l'acte indiqué dans CONTEXT (${act.label}). Si c'est le dernier épisode, conclus. Sinon, laisse une ouverture.
+${pixverseMode === 'text2video' && hasImage ? '17. MODE TEXT-TO-VIDEO + IMAGE : PixVerse ne voit pas l\'image. Tu DOIS décrire le personnage en détail dans "prompt_pixverse".\n' : ''}
+
+IMPORTANT - SÉPARATION DES DIALOGUES :
+- Quand plusieurs dialogues sont présents, ils doivent être SÉPARÉS par une pause ou une action.
+- Exemple (prompt_pixverse en anglais) : She whispers: "..." She pauses, then murmurs: "..."
+- Ne JAMAIS utiliser "followed by" pour coller des dialogues.
+
+Respond ONLY in JSON with this structure :
+{
+  "episode_number": ${episodeNumber},
+  "total_episodes": ${totalEpisodes},
+  "act": "${act.label}",
+  "prompt_number": ${promptNumber},
+  "prompts_per_episode": ${promptsPerEpisode},
+  "prompt_duration": "${promptDuration} seconds",
+  "scenes_count": ${scenesCount},
+  "scenario": "Description de la scène en français.",
+  "mise_en_scene": {
+    "camera": "Description des mouvements de caméra (medium shot, wide shot)",
+    "lumiere": "Description de la lumière",
+    "plans": ["plan large", "plan moyen", "plan en pied (full shot)"]
+  },
+  "photographie": "Ambiance visuelle, couleurs, textures${sp.render3d ? ', matériaux CGI, subsurface scattering, éclairage 3D cohérent avec le style ' + sp.label : ', grain et optique cinéma'}",
+  "musique": "Style musical, émotion",
+  "dialogues": ["dialogue 1 en ${L.lower}", "dialogue 2 en ${L.lower}"],
+  "sons_ambiants": ["son 1", "son 2"],
+  "scenes": [
+    {"id": 1, "action": "...", "camera": "...", "dialogue": "Dialogue avec tonalité en ${L.lower} (ex: (chuchoté, urgent) « T’es là… Je le sais. ») ou \"\" si pas de dialogue", "musique": "...", "duree": "0:00-0:${perScene}"}
+  ],
+  "ambiance_sonore": "Global sound description",
+  "voix_haute": ["Key lines in ${L.en}"],
+  "resume_fin": "PLAN [large/moyen/en pied] : [position exacte], [regard], [arme], [lumière], [sons], [météo]. OBJETS ET ARMES (état exact) : [objet/arme : état et position]. VÊTEMENTS COMPLETS (même hors plan) : [haut], [bas], [chaussures], [accessoires]. Le prompt suivant doit reprendre EXACTEMENT ce personnage avec ces vêtements.",
+  "resume_histoire": "Résumé narratif en français (2 phrases max) : événements de ce prompt + enjeu en cours. Pas de description visuelle.",
+  "synthese_histoire": "Synthèse cumulative en français de TOUTE la série depuis le début (5 phrases max). Garde personnages, enjeu, relations, secrets, objets clés.",
+  "prompt_pixverse": "The single paragraph in English (${isImage2Video ? '50-80' : '50-120'} words). START with the style tag: \\"${styleTag}\\" — then the scene, then dialogues SEPARATED in quotes with tonalité, applying RÈGLE 72, 71, 73, 77 (only medium, wide or full shots) and 78 (objects consistent). IMPORTANT : the prompt is in ENGLISH, ALL DIALOGUES MUST BE IN ${L.en}. Use double quotes \\" \\" for dialogues.${pixverseMode === 'text2video' && hasImage ? ' DESCRIBE THE CHARACTER IN DETAIL (PixVerse does not see the reference image).' : ''}",
+  "recommandation_prompt_suivant": { "duree": ${promptDuration}, "raison": "brief justification" }
+}`;
+}
+
+// ============================================================
+// 7. DIALOGUES
+// ============================================================
+const DIALOGUE_REGEX = /"(.*?)"/g;
+
+function normalizeDialogueForPrompt(raw) {
+    let text = String(raw).trim();
+    text = text.replace(/^["«»]+\s*/, '').replace(/\s*["«»]+$/, '');
+    return text.trim();
+}
+
+function extractDialogues(text) {
+    const matches = [];
+    let m;
+    const re = new RegExp(DIALOGUE_REGEX.source, 'g');
+    while ((m = re.exec(text)) !== null) {
+        const content = m[1].trim();
+        if (content.length > 0) matches.push(content);
+    }
+    return matches;
+}
+
+function replaceNthQuoted(text, n, newContent) {
+    const re = new RegExp(DIALOGUE_REGEX.source, 'g');
+    let m;
+    let index = 0;
+    let result = '';
+    let lastEnd = 0;
+    while ((m = re.exec(text)) !== null) {
+        result += text.substring(lastEnd, m.index);
+        if (index === n) {
+            result += '"' + newContent + '"';
+        } else {
+            result += m[0];
+        }
+        lastEnd = re.lastIndex;
+        index++;
+    }
+    result += text.substring(lastEnd);
+    return result;
+}
+
+// Normalise un texte pour comparer deux dialogues (casse, accents, ponctuation)
+function normForMatch(t) {
+    return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/[«»"“”„.,!?;:…'’\-–—()]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function dialogueSimilarity(a, b) {
+    a = normForMatch(a); b = normForMatch(b);
+    if (!a || !b) return 0;
+    if (a === b) return 1;
+    if (a.indexOf(b) !== -1 || b.indexOf(a) !== -1) return 0.9;
+    const A = new Set(a.split(' ')), B = new Set(b.split(' '));
+    let inter = 0;
+    A.forEach(function(w) { if (B.has(w)) inter++; });
+    return inter / Math.max(A.size, B.size);
+}
+// Textes entre guillemets du prompt qui sont de vrais dialogues (exclut les phrases techniques)
+const NON_DIALOGUE_RE = /finger off trigger|use only medium|remains visible throughout|re-render in|gunshot echoing/i;
+function findDialogueSegments(text) {
+    const out = [];
+    const re = new RegExp(DIALOGUE_REGEX.source, 'g');
+    const tagHead = getStyleTag().slice(0, 30).toLowerCase();
+    let m;
+    while ((m = re.exec(text)) !== null) {
+        const c = m[1].trim();
+        if (!c || NON_DIALOGUE_RE.test(c) || c.toLowerCase().indexOf(tagHead) !== -1) continue;
+        out.push({ start: m.index, end: re.lastIndex, content: c });
+    }
+    return out;
+}
+// Sépare la tonalité "(chuchoté)" du texte et retire les guillemets
+function cleanDialogueText(raw) {
+    let t = String(raw || '').trim();
+    const tone = t.match(/\([^)]*\)/);
+    if (tone) t = t.replace(/\([^)]*\)/, '').trim();
+    const inner = t.match(/[«"“]\s*([^«»"“”]+?)\s*[»"”]/);
+    if (inner) t = inner[1];
+    return { text: normalizeDialogueForPrompt(t), tone: tone ? tone[0] : '' };
+}
+
+window.applyDialogueFromTable = function(episodeNum, promptNum, sceneIndex, inputId) {
+    const input = document.getElementById(inputId);
+    if (!input) { console.error("Input not found:", inputId); return; }
+    const raw = input.value.trim();
+    if (!raw) { alert('Le dialogue ne peut pas être vide.'); return; }
+    const neu = cleanDialogueText(raw);
+    if (!neu.text) { alert('Le dialogue ne contient pas de texte valide.'); return; }
+
+    const promptBox = document.getElementById('pvPrompt-' + episodeNum + '-' + promptNum);
+    if (!promptBox) { console.error("Prompt box not found:", 'pvPrompt-' + episodeNum + '-' + promptNum); return; }
+
+    const rawText = promptBox.textContent;
+    const negIndex = rawText.indexOf('Negative prompt:');
+    const promptPart = negIndex !== -1 ? rawText.substring(0, negIndex).trimEnd() : rawText;
+    const negativePart = negIndex !== -1 ? rawText.substring(negIndex) : '';
+
+    const segKey = episodeNum + '-' + promptNum;
+    const data = SEG_DATA[segKey];
+    const segs = findDialogueSegments(promptPart);
+    if (!segs.length) { alert('Aucun dialogue entre guillemets trouvé dans le prompt.'); return; }
+
+    // 1) On cherche le dialogue actuel de cette scène dans le prompt (par son texte)
+    const scene = data && data.scenes ? data.scenes[sceneIndex] : null;
+    const oldText = scene ? (scene._pvText || cleanDialogueText(scene.dialogue).text) : '';
+    let target = -1, best = 0;
+    if (oldText) {
+        segs.forEach(function(sg, i) {
+            const sc = dialogueSimilarity(sg.content, oldText);
+            if (sc > best) { best = sc; target = i; }
+        });
+    }
+    // 2) Sinon, repli sur le rang du dialogue parmi les scènes parlées
+    if (best < 0.5) {
+        let countBefore = 0;
+        const sceneDialogues = data && data.scenes ? data.scenes.map(function(x) { return x.dialogue || ''; }) : [];
+        for (let i = 0; i < sceneIndex; i++) {
+            if (sceneDialogues[i] && sceneDialogues[i].trim() !== '') countBefore++;
+        }
+        target = countBefore < segs.length ? countBefore : -1;
+    }
+    if (target === -1) {
+        alert('Impossible de retrouver le dialogue de la scène ' + (sceneIndex + 1) + ' dans le prompt (' + segs.length + ' dialogue(s) trouvés).');
+        return;
+    }
+
+    const sg = segs[target];
+    const newPrompt = promptPart.slice(0, sg.start) + '"' + neu.text + '"' + promptPart.slice(sg.end);
+    promptBox.textContent = negativePart ? newPrompt + '\n\n' + negativePart : newPrompt;
+
+    if (scene) {
+        scene.dialogue = neu.text + (neu.tone ? ' ' + neu.tone : '');
+        scene._pvText = neu.text;
+    }
+    if (data) {
+        data._dialoguesInPrompt = extractDialogues(newPrompt);
+        data._pvEdited = newPrompt;
+    }
+    saveSession();
+    statusDiv.innerHTML = '<div class="status success">✅ Dialogue de la scène ' + (sceneIndex + 1) + ' remplacé.</div>';
+};
+
+// ============================================================
+// 8. NORMALISATION DU PROMPT PIXVERSE
+// ============================================================
+const BASE_NEGATIVE_PROMPT = 'deformed faces, flickering, extra fingers, incorrect anatomy, bad proportions, ' +
+    'unnatural lighting, disappearing weapon, holstered weapon, blur, text, watermarks, extra limbs, ' +
+    'flat lighting, oversaturated colors';
+
+function normalizePixversePrompt(raw, styleTag, styleNegative) {
+    let p = String(raw || '');
+
+    p = p.replace(/«\s*/g, '"').replace(/\s*»/g, '"').replace(/[“”„]/g, '"');
+    p = p.replace(/[‘’]/g, "'");
+
+    p = p.replace(/\b(no|never|avoid|without|not)\s+(?:(?:use|using|show|showing|include|have|any)\s+)*(?:extreme\s+|medium\s+)?(?:close[\s-]?ups?|gros plans?|tight shots?)(?:\s+shots?)?/gi, 'no face-filling frames');
+
+    const closeUpPatterns = [
+        /\b(extreme|medium)\s+close[\s-]?ups?(\s+shots?)?/gi,
+        /\bclose[\s-]?ups?(\s+shots?)?/gi,
+        /\btight\s+(shot|framing|frame)s?/gi,
+        /\b(insert|detail|macro)\s+shots?/gi,
+        /\bmacro\b/gi,
+        /\bextreme\s+gros\s+plan/gi,
+        /\bgros\s+plan/gi,
+        /\bplan\s+(rapproché|serré)/gi
+    ];
+    closeUpPatterns.forEach(function(re) { p = p.replace(re, 'medium shot'); });
+    p = p.replace(/\bmedium shot(?:\s+shots?\b)+/gi, 'medium shot');
+
+    p = p.replace(/\s{2,}/g, ' ').trim();
+
+    if (styleTag) {
+        const headWords = styleTag.split(/[,\s]+/).slice(0, 4).join(' ').toLowerCase();
+        if (headWords && p.toLowerCase().indexOf(headWords) === -1) {
+            p = styleTag.charAt(0).toUpperCase() + styleTag.slice(1) + '. ' + p;
+        }
+    }
+
+    const rule77 = 'Use only medium, wide, or full shots.';
+    if (p.indexOf(rule77) === -1) {
+        const roomAvailable = (p.length + 1 + rule77.length + 2 + 'Negative prompt: '.length + BASE_NEGATIVE_PROMPT.length + (styleNegative ? 2 + styleNegative.length : 0)) <= 1500;
+        if (roomAvailable) p = p.replace(/\s+$/, '') + ' ' + rule77;
+    }
+
+    const hasShotType = /\b(medium|wide|full)\s+shot\b/i.test(p);
+    if (!hasShotType) {
+        p = p.replace(/([.!?])\s*/, '$1 Medium shot, ');
+    }
+
+    return p;
+}
+
+// ============================================================
+// 9. APPEL API
+// ============================================================
+async function callOpenRouter(prompt, signal) {
+    const apiKey = getApiKey();
+    if (!apiKey) throw new Error('Clé API manquante.');
+
+    const sp = getStylePreset(getStyle());
+    const styleTag = sp.tag;
+    const styleNegative = sp.negative;
+    const L = getLangInfo(getDialogLanguage());
+
+    const SYSTEM_PROMPT = `Tu es un réalisateur de cinéma universel — Spielberg + Cameron + Nolan + Deakins + Williams + Kahn.
+
+RÈGLES ABSOLUES :
+- Règle 67 : Réalisateur universel.
+- Règle 69 : NE PAS décrire le personnage si une image est fournie À PIXVERSE (mode Image-to-Video), même si l'image n'a pas été analysée dans l'app. En mode Text-to-Video + image analysée, DÉCRIRE le personnage en détail.
+- Règle 75 : DESCRIPTION COMPLÈTE DES VÊTEMENTS dans le resume_fin.
+- Règle 72 : Synchro labiale. Minimum 2 dialogues, 1 par scène max. Caméra stable, lèvres visibles.
+- Règle 71 : Tir uniquement sur instruction explicite.
+- Règle 70 : Isoler le tir dans une phrase séparée.
+- Règle 73 : resume_fin ultra-précis.
+- Règle 77 : INTERDICTION DES GROS PLANS. Utiliser UNIQUEMENT : medium shot, wide shot, full shot.
+- Règle 78 : objets et armes cohérents et décrits.
+
+🎨 STYLE VISUEL VERROUILLÉ (OBLIGATOIRE) :
+- Style choisi : ${sp.label}
+- Descriptif long : "${sp.prompt}"
+- TAG COURT à recopier MOT POUR MOT AU TOUT DÉBUT de "prompt_pixverse" : "${styleTag}"
+${sp.render3d ? '- FILM D\'ANIMATION 3D : rendu CGI, pas de peau photoréaliste, pas de prise de vue réelle. Re-styliser toute image de référence en 3D.\n' : ''}
+- INTERDIT (negative prompt) : ${styleNegative}
+- Ne JAMAIS changer de style d'un prompt à l'autre : le tag doit être identique dans TOUS les prompts de la série.
+
+📺 STRUCTURE EN 3 ACTES (OBLIGATOIRE) :
+- La série est découpée en 3 actes calculés sur la durée totale.
+- Acte I : Introduction (premiers ~25% des épisodes)
+- Acte II : Développement (épisodes du milieu, ~50%)
+- Acte III : Conclusion (derniers ~25%)
+- Le prompt utilisateur indique l'acte global de l'épisode.
+- Si c'est le DERNIER épisode de la série : tu DOIS conclure (résolution, image finale, pas de cliffhanger).
+- Sinon : tu DOIS laisser une ouverture pour l'épisode suivant.
+
+⚠️ LANGUE (OBLIGATOIRE) :
+- "prompt_pixverse" est TOUJOURS en ANGLAIS.
+- TOUS les dialogues sont en ${L.upper}. Aucune autre langue pour les dialogues.
+- Exemple correct : ${L.good}
+- Exemple incorrect : ${L.bad}
+
+⚠️ GUILLEMETS DES DIALOGUES (OBLIGATOIRE) :
+- Dans le prompt final, TOUS les dialogues doivent utiliser des guillemets doubles " ".
+- Dans le tableau, les dialogues sont affichés avec des guillemets français « ».
+
+⚠️ MINIMUM 2 DIALOGUES PAR PROMPT, SUR 2 SCÈNES DIFFÉRENTES (OBLIGATOIRE) :
+- Chaque prompt DOIT contenir AU MOINS 2 dialogues distincts.
+- Les 2 dialogues doivent être placés dans AU MOINS 2 scènes DIFFÉRENTES (champ "dialogue" de chaque scène).
+- Une scène sans dialogue doit avoir "dialogue": "" (chaîne vide).
+- Ne JAMAIS mettre 2 dialogues dans la même scène.
+- Ne JAMAIS renvoyer 0 ou 1 seul dialogue.
+- EXCEPTION : le prompt d'OUVERTURE de la série (épisode 1, prompt 1) suit ses propres règles indiquées dans le prompt utilisateur (scène 1 sans dialogue, minimum 1 dialogue).
+
+⚠️ NOMBRE DE SCÈNES IMPOSÉ (OBLIGATOIRE) :
+- Le nombre de scènes est indiqué dans le prompt utilisateur. Tu DOIS le respecter EXACTEMENT.
+- Le champ "scenes_count" doit correspondre au nombre de scènes.
+- Le tableau "scenes" doit avoir exactement ce nombre d'entrées.
+
+IMPORTANT - SÉPARATION DES DIALOGUES :
+- Quand plusieurs dialogues sont présents, sépare-les avec une pause ou une action.
+- Ne JAMAIS utiliser "followed by" pour coller des dialogues.
+
+RÉPONDS UNIQUEMENT EN JSON AVEC LA STRUCTURE DEMANDÉE.`;
+
+    const response = await fetch(getChatUrl(), {
+        method: 'POST',
+        headers: {
+            'Authorization': 'Bearer ' + apiKey,
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+            model: getModel(),
+            messages: [
+                { role: 'system', content: SYSTEM_PROMPT },
+                { role: 'user', content: prompt }
+            ],
+            temperature: 0.7
+        }),
+        signal: signal
+    });
+
+    if (!response.ok) {
+        const errText = await response.text();
+        throw new Error('Erreur API (' + response.status + ') : ' + errText.slice(0, 400));
+    }
+    const data = await response.json();
+    const content = data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
+    if (!content) throw new Error('Réponse vide ou format inattendu.');
+
+    let jsonContent = content.replace(/```json\s*|```\s*/g, '').trim();
+    const firstBrace = jsonContent.indexOf('{');
+    const lastBrace = jsonContent.lastIndexOf('}');
+    if (firstBrace !== -1 && lastBrace > firstBrace) jsonContent = jsonContent.slice(firstBrace, lastBrace + 1);
+    let parsed;
+    try {
+        parsed = JSON.parse(jsonContent);
+    } catch (e) {
+        throw new Error('JSON invalide renvoyé par le LLM. Réessayez ou changez de modèle. Détail : ' + e.message);
+    }
+    return parsed;
+}
+
+function copyPvPrompt(elId) {
+    const el = document.getElementById(elId);
+    if (!el) return;
+    const text = el.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function() {
+            statusDiv.innerHTML = '<div class="status success">📋 Prompt copié !</div>';
+        }).catch(function() {
+            statusDiv.innerHTML = '<div class="status error">❌ Copie auto impossible.</div>';
+        });
+    } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); statusDiv.innerHTML = '<div class="status success">📋 Prompt copié !</div>'; }
+        catch (e) { statusDiv.innerHTML = '<div class="status error">❌ Copie impossible.</div>'; }
+        document.body.removeChild(ta);
+    }
+}
+
+// ============================================================
+// 10. PERSISTANCE
+// ============================================================
+const LS_SESSION = 'realisateur_episodes_session_v5';
+
+function saveSession() {
+    try {
+        const payload = {
+            app: 'realisateur-ia-episodes',
+            version: 5,
+            savedAt: new Date().toISOString(),
+            generatedEpisodes: generatedEpisodes,
+            generatedPrompts: generatedPrompts,
+            lastPromptSummary: lastPromptSummary,
+            lastStorySynthesis: lastStorySynthesis,
+            lastStoryResume: lastStoryResume,
+            idea: getIdea(),
+            location: getLocation(),
+            plot: getPlot(),
+            style: getStyle(),
+            pixverseMode: getPixverseMode(),
+            seriesMinutes: getSeriesMinutes(),
+            promptsPerEpisode: getPromptsPerEpisode(),
+            scenesPerPrompt: getScenesPerPrompt(),
+            promptDuration: getPromptDuration(),
+            episodesToGenerate: getEpisodesToGenerate(),
+            dialogLanguage: getDialogLanguage(),
+            motionMode: getMotionMode(),
+            audioMode: getAudioMode(),
+            quality: qualitySelect.value,
+            imageDescription: imageDescription,
+            segments: SEG_DATA
+        };
+        localStorage.setItem(LS_SESSION, JSON.stringify(payload));
+        updateSessionInfo();
+    } catch (e) {}
+}
+
+function loadSession() {
+    let raw = null;
+    try { raw = JSON.parse(localStorage.getItem(LS_SESSION) || 'null'); } catch (e) {}
+    if (!raw || raw.version !== 5) { updateSessionInfo(); return; }
+    generatedEpisodes = raw.generatedEpisodes || 0;
+    generatedPrompts = raw.generatedPrompts || 0;
+    lastPromptSummary = raw.lastPromptSummary || '';
+    lastStorySynthesis = raw.lastStorySynthesis || '';
+    lastStoryResume = raw.lastStoryResume || '';
+    if (raw.idea) ideaInput.value = raw.idea;
+    if (raw.location) locationInput.value = raw.location;
+    if (raw.plot) plotInput.value = raw.plot;
+    if (raw.style && STYLE_PRESETS[raw.style]) styleSelect.value = raw.style;
+    if (raw.pixverseMode) pixverseModeSelect.value = raw.pixverseMode;
+    if (raw.seriesMinutes) seriesMinutesInput.value = raw.seriesMinutes;
+    if (raw.promptsPerEpisode) promptsPerEpisodeSelect.value = raw.promptsPerEpisode;
+    if (raw.scenesPerPrompt) scenesPerPromptSelect.value = raw.scenesPerPrompt;
+    if (raw.promptDuration) promptDurationInput.value = raw.promptDuration;
+    if (raw.episodesToGenerate) episodesToGenerateInput.value = raw.episodesToGenerate;
+    if (raw.dialogLanguage) dialogLanguageSelect.value = raw.dialogLanguage;
+    if (raw.motionMode) motionModeSelect.value = raw.motionMode;
+    if (raw.audioMode) audioModeSelect.value = raw.audioMode;
+    if (raw.quality) qualitySelect.value = raw.quality;
+    if (raw.imageDescription) {
+        imageDescription = raw.imageDescription;
+        memorySource.textContent = '(restaurée de la session précédente : clique sur « Oublier » si ce n\'est plus ton image)';
+        memoryText.textContent = imageDescription;
+        memoryDisplay.style.display = 'block';
+    }
+    updateStyleHint();
+    updateModeHint();
+    updateSeriesCalc();
+    if (raw.segments) {
+        Object.keys(raw.segments).forEach(function(k) { SEG_DATA[k] = raw.segments[k]; });
+        renderAllSegments();
+    }
+    updateSessionInfo();
+}
+
+// Liste des clés "épisode-prompt" triées dans l'ordre chronologique
+function sortedSegKeys() {
+    return Object.keys(SEG_DATA).sort(function(a, b) {
+        const pa = a.split('-').map(Number), pb = b.split('-').map(Number);
+        return (pa[0] - pb[0]) || (pa[1] - pb[1]);
+    });
+}
+
+// Ré-affiche toutes les cartes depuis SEG_DATA (session restaurée ou importée)
+function renderAllSegments() {
+    container.innerHTML = '';
+    const byEpisode = {};
+    sortedSegKeys().forEach(function(k) {
+        const parts = k.split('-');
+        const ep = parseInt(parts[0]);
+        if (!byEpisode[ep]) byEpisode[ep] = [];
+        byEpisode[ep].push({ num: parseInt(parts[1]), data: SEG_DATA[k] });
+    });
+    const totalEp = getTotalEpisodes();
+    const pp = getPromptsPerEpisode();
+    const pd = getPromptDuration();
+    Object.keys(byEpisode).sort(function(a, b) { return a - b; }).forEach(function(ep) {
+        const episodeBlock = document.createElement('div');
+        episodeBlock.className = 'episode-block';
+        episodeBlock.innerHTML = renderEpisodeHeader(parseInt(ep), totalEp, pp, pd);
+        byEpisode[ep].forEach(function(item) {
+            const cardDiv = document.createElement('div');
+            cardDiv.innerHTML = renderPromptCard(item.data, parseInt(ep), item.num, pp);
+            episodeBlock.appendChild(cardDiv.firstChild);
+        });
+        container.appendChild(episodeBlock);
+    });
+}
+
+function clearSession() {
+    try { localStorage.removeItem(LS_SESSION); } catch (e) {}
+    generatedEpisodes = 0;
+    generatedPrompts = 0;
+    lastPromptSummary = '';
+    lastStorySynthesis = '';
+    lastStoryResume = '';
+    forgetImageMemory();
+    updateSessionInfo();
+}
+
+function updateSessionInfo() {
+    if (!sessionInfo) return;
+    const total = getTotalEpisodes();
+    if (generatedEpisodes > 0) {
+        const pct = Math.min(100, Math.round(generatedEpisodes / total * 100));
+        sessionInfo.innerHTML = '💾 Session v5 : <b>' + generatedEpisodes + '/' + total + '</b> épisode(s) (' + pct + '%) · <b>' + generatedPrompts + '</b> prompt(s) sauvegardés.';
+    } else {
+        sessionInfo.innerHTML = '💾 Aucune session sauvegardée. Série de ' + total + ' épisode(s) prévue.';
+    }
+}
+
+// ============================================================
+// 11. RENDER
+// ============================================================
+function renderPromptCard(data, episodeNum, promptNum, promptsPerEpisode) {
+    const quality = getQuality();
+    const promptDuration = getPromptDuration();
+    const sp = getStylePreset(getStyle());
+
+    const realScenesCount = data && data.scenes ? data.scenes.length :
+                            (data && data.scenes_count ? data.scenes_count : getScenesPerPrompt());
+    const expectedScenes = getScenesPerPrompt();
+    const scenesMismatch = realScenesCount !== expectedScenes;
+
+    const segKey = episodeNum + '-' + promptNum;
+    const styleTag = sp.tag;
+    const styleNeg = sp.negative;
+    const pvPrompt = data._pvEdited || normalizePixversePrompt(data.prompt_pixverse || '', styleTag, styleNeg);
+
+    data._dialoguesInPrompt = extractDialogues(pvPrompt);
+    SEG_DATA[segKey] = data;
+
+    const scenesWithDialogue = data && data.scenes
+        ? data.scenes.filter(function(s) { return s.dialogue && String(s.dialogue).trim() !== ''; }).length
+        : 0;
+    const minDlg = minDialoguesFor(episodeNum, promptNum);
+    const dialogueWarning = scenesWithDialogue < minDlg;
+
+    const negative = BASE_NEGATIVE_PROMPT + (styleNeg ? ', ' + styleNeg : '');
+    const fullPrompt = pvPrompt + '\n\nNegative prompt: ' + negative;
+    const charCount = fullPrompt.length;
+    const charColor = charCount > 1500 ? '#eab308' : '#86efac';
+    const promptBoxId = 'pvPrompt-' + episodeNum + '-' + promptNum;
+
+    let html = '<div class="prompt-card' + (dialogueWarning || scenesMismatch ? ' warning-border' : '') + '">';
+    html += '<div class="prompt-card-header">';
+    html += '<span class="num">PROMPT ' + promptNum + '/' + promptsPerEpisode + '</span>';
+    html += '<span class="dur">⏱️ ' + promptDuration + ' s</span>';
+    if (isOpeningPrompt(episodeNum, promptNum)) html += '<span class="credit-badge gold">🎬 OUVERTURE</span>';
+    html += '<span class="credit-badge">🎯 ' + quality + '</span>';
+    html += '<span class="credit-badge style-badge">' + sp.icon + ' ' + esc(sp.label) + '</span>';
+    html += '<span class="credit-badge">🎬 ' + getMotionMode() + '</span>';
+    html += '<span class="credit-badge">🔊 ' + getAudioMode() + '</span>';
+    html += '<span class="credit-badge">🎥 ' + (getPixverseMode() === 'image2video' ? 'I2V' : 'T2V') + '</span>';
+    if (scenesMismatch) {
+        html += '<span class="credit-badge warning-badge">🎭 ' + realScenesCount + ' scènes (' + expectedScenes + ' attendues)</span>';
+    } else {
+        html += '<span class="credit-badge">🎭 ' + realScenesCount + ' scènes</span>';
+    }
+    if (dialogueWarning) {
+        html += '<span class="credit-badge warning-badge">⚠️ ' + scenesWithDialogue + ' scène(s) avec dialogue (min ' + minDlg + ')</span>';
+    } else {
+        html += '<span class="credit-badge success-badge">🗣️ ' + scenesWithDialogue + ' dialogues</span>';
+    }
+    if (getPixverseMode() === 'image2video') {
+        html += '<span class="credit-badge" style="border-color:#22c55e;color:#86efac;">📸 RÈGLE 69' + (imageDescription ? ' · image analysée' : ' · image non analysée') + '</span>';
+    } else if (imageDescription) {
+        html += '<span class="credit-badge" style="border-color:#22c55e;color:#86efac;">📸 DESCRIPTION OBLIGATOIRE</span>';
+    }
+    html += '</div>';
+
+    if (dialogueWarning || scenesMismatch) {
+        html += '<div class="status warning" style="margin:6px 0;">⚠️ Ce prompt ne respecte pas toutes les contraintes. Tu peux le régénérer avec le bouton ci-dessous.</div>';
+    }
+
+    html += '<div class="flex" style="margin-bottom:8px;">';
+    html += '<button class="btn btn-warning btn-sm" onclick="regenerateSinglePrompt(' + episodeNum + ', ' + promptNum + ')">🔄 Régénérer ce prompt</button>';
+    html += '</div>';
+
+    if (data.scenario) {
+        html += '<div class="meta-section" style="border-left-color:#facc15;"><h3>📖 SCÉNARIO</h3><p>' + esc(data.scenario) + '</p></div>';
+    }
+    if (data.mise_en_scene) {
+        html += '<div class="meta-section" style="border-left-color:#3b82f6;"><h3>🎥 MISE EN SCÈNE</h3>';
+        if (data.mise_en_scene.camera) html += '<p><strong>Caméra :</strong> ' + esc(data.mise_en_scene.camera) + '</p>';
+        if (data.mise_en_scene.lumiere) html += '<p><strong>Lumière :</strong> ' + esc(data.mise_en_scene.lumiere) + '</p>';
+        if (data.mise_en_scene.plans && data.mise_en_scene.plans.length) html += '<p><strong>Plans :</strong> ' + esc(data.mise_en_scene.plans.join(' → ')) + '</p>';
+        html += '</div>';
+    }
+    if (data.photographie) {
+        html += '<div class="meta-section" style="border-left-color:#8b5cf6;"><h3>📷 PHOTOGRAPHIE</h3><p>' + esc(data.photographie) + '</p></div>';
+    }
+    if (data.musique) {
+        html += '<div class="meta-section" style="border-left-color:#ec4899;"><h3>🎵 MUSIQUE</h3><p>' + esc(data.musique) + '</p></div>';
+    }
+    if (data.dialogues || data.sons_ambiants) {
+        html += '<div class="meta-section" style="border-left-color:#22c55e;">';
+        if (data.dialogues && data.dialogues.length) {
+            html += '<h3>🗣️ DIALOGUES (' + data.dialogues.length + ')</h3><div class="voice-lines">';
+            data.dialogues.forEach(function(d) { html += '<span>' + esc(ensureQuoted(d)) + '</span>'; });
+            html += '</div>';
+        }
+        if (data.sons_ambiants && data.sons_ambiants.length) {
+            html += '<h3 style="margin-top:6px;">🔊 SONS AMBIANTS</h3><div class="voice-lines">';
+            data.sons_ambiants.forEach(function(s) { html += '<span style="border-color:#22c55e;color:#86efac;">' + esc(s) + '</span>'; });
+            html += '</div>';
+        }
+        html += '</div>';
+    }
+
+    html += '<div class="meta-section" style="border-left-color:#facc15;">';
+    html += '<h3>🎬 PROMPT PIXVERSE V6 (' + promptDuration + 's) — ' + quality + ' — ' + esc(sp.label) + '</h3>';
+    html += '<p style="font-size:0.75rem; color:#94a3b8; margin-bottom:6px;">🔒 Règle 77 : Plans moyens/larges uniquement | 🔒 Guillemets normalisés " " | 🔒 Prompt en anglais, dialogues en ' + getLangInfo(getDialogLanguage()).lower + ' | 🔒 Style verrouillé (' + esc(sp.label) + ') | 🔒 ' + realScenesCount + ' scènes | 🔒 Min. 2 dialogues sur 2 scènes | 🔒 ' + (getPixverseMode() === 'image2video' ? 'Règle 69 (I2V)' : 'Description obligatoire (T2V)') + '</p>';
+    html += '<div class="result-box" id="' + promptBoxId + '" contenteditable="true">' + esc(fullPrompt) + '</div>';
+    html += '<div class="flex"><button class="btn btn-primary btn-sm" onclick="copyPvPrompt(\'' + promptBoxId + '\')">📋 Copier</button>';
+    html += '<span style="font-size:0.75rem; color:' + charColor + ';">' + charCount + ' / 1500</span></div></div>';
+
+    html += '<table class="storyboard-table"><thead><tr>';
+    html += '<th>SCÈNE</th><th>ACTION</th><th>CAMÉRA</th><th>DIALOGUE (1 par scène max)</th><th>SON</th><th>DURÉE</th>';
+    html += '</tr></thead><tbody>';
+
+    const dialoguesFromPrompt = data._dialoguesInPrompt;
+
+    if (data.scenes && data.scenes.length) {
+        data.scenes.forEach(function(scene, index) {
+            const dialog = scene.dialogue || '';
+            const hasDialog = dialog && dialog.trim().length > 0;
+            let dialogToShow = hasDialog ? dialog : '';
+            const inputId = 'dialogue-' + episodeNum + '-' + promptNum + '-' + index;
+
+            html += '<tr>';
+            html += '<td class="scene-id">' + esc(scene.id) + '</td>';
+            html += '<td>' + esc(scene.action || '-') + '</td>';
+            html += '<td>' + esc(scene.camera || '-') + '</td>';
+
+            if (dialogToShow.trim() !== '') {
+                html += '<td style="min-width:220px;">';
+                html += '<div class="dialogue-cell">';
+                html += '<textarea id="' + inputId + '" class="dialogue-input" rows="4" placeholder="3-5 mots + tonalité (en ' + getLangInfo(getDialogLanguage()).lower + ')">' + esc(dialogToShow) + '</textarea>';
+                html += '<button class="btn-sm btn-primary" onclick="applyDialogueFromTable(' + episodeNum + ', ' + promptNum + ', ' + index + ', \'' + inputId + '\')">✅ Remplacer</button>';
+                html += '</div>';
+                html += '</td>';
+            } else {
+                html += '<td style="color:#64748b;">🔇</td>';
+            }
+
+            html += '<td>' + esc(scene.musique || '-') + '</td>';
+            html += '<td>' + esc(scene.duree || '-') + '</td>';
+            html += '</tr>';
+        });
+    } else {
+        html += '<tr><td colspan="6" style="text-align:center;color:#64748b;">Aucune scène générée</td></tr>';
+    }
+    html += '</tbody></table>';
+
+    if (data.ambiance_sonore) {
+        html += '<div class="meta-section" style="border-left-color:#22c55e;"><h3>🔊 AMBIANCE SONORE</h3><p>' + esc(data.ambiance_sonore) + '</p></div>';
+    }
+    if (data.voix_haute && data.voix_haute.length) {
+        html += '<div class="meta-section" style="border-left-color:#facc15;"><h3>🗣️ VOIX À HAUTE VOIX</h3><div class="voice-lines">';
+        data.voix_haute.forEach(function(line) { html += '<span>' + esc(ensureQuoted(line)) + '</span>'; });
+        html += '</div></div>';
+    }
+
+    html += '<div class="continuity-box"><strong>🔄 Résumé de fin (Règle 73 + 75 + 78) :</strong><br>' + esc(data.resume_fin || 'Non spécifié') + '</div>';
+    if (data.resume_histoire) {
+        html += '<div class="continuity-box" style="border-left-color:#22c55e;"><strong>📖 Histoire (narratif) :</strong><br>' + esc(data.resume_histoire) + '</div>';
+    }
+    if (data.synthese_histoire) {
+        html += '<div class="continuity-box" style="border-left-color:#facc15;"><strong>🧠 Synthèse cumulative :</strong><br>' + esc(data.synthese_histoire) + '</div>';
+    }
+    const reco = data.recommandation_prompt_suivant;
+    if (reco) {
+        const recoTxt = (reco.duree ? esc(reco.duree) + ' s' : '') + (reco.raison ? ' — ' + esc(reco.raison) : '');
+        if (recoTxt) html += '<div class="reco-box">💡 <strong>Recommandation :</strong> ' + recoTxt + '</div>';
+    }
+
+    html += '</div>';
+    return html;
+}
+
+function renderEpisodeHeader(episodeNum, totalEp, promptsPerEpisode, promptDuration) {
+    const quality = getQuality();
+    const sp = getStylePreset(getStyle());
+    const scenesCount = getScenesPerPrompt();
+    const act = actInfo(episodeNum, totalEp);
+    const ranges = actRanges(totalEp);
+    const episodeDuration = promptsPerEpisode * promptDuration;
+    const epStart = (episodeNum - 1) * episodeDuration;
+    const epEnd = episodeNum * episodeDuration;
+    const seriesTotal = totalEp * episodeDuration;
+    const isLast = episodeNum === totalEp;
+
+    let html = '<div class="episode-title">📺 ÉPISODE ' + episodeNum + ' / ' + totalEp + ' — ' + esc(act.short) + '</div>';
+    html += '<div class="episode-toolbar">';
+    html += '<span class="credit-badge ' + act.badgeClass + '">' + esc(act.short) + '</span>';
+    html += '<span class="credit-badge gold">' + fmtTime(epStart) + ' → ' + fmtTime(epEnd) + ' / ' + fmtTime(seriesTotal) + '</span>';
+    if (isLast) {
+        html += '<span class="credit-badge success-badge">🎬 DERNIER ÉPISODE — Conclusion</span>';
+    }
+    html += '<span class="label">🎬 Durée :</span>';
+    html += '<span class="credit-badge">' + episodeDuration + ' s = ' + promptsPerEpisode + ' × ' + promptDuration + ' s</span>';
+    html += '<span class="label">🎭 Scènes / prompt :</span>';
+    html += '<span class="credit-badge">' + scenesCount + '</span>';
+    html += '<span class="credit-badge style-badge">' + sp.icon + ' ' + esc(sp.label) + '</span>';
+    html += '<span class="credit-badge gold">' + esc(getProviderConfig().label) + ' · ' + esc(getModel()) + '</span>';
+    html += '</div>';
+    return html;
+}
+
+// ============================================================
+// 12. GÉNÉRATION
+// ============================================================
+function setGeneratingUI(on) {
+    isGenerating = on;
+    generateBtn.disabled = on;
+    nextBtn.disabled = on;
+    cancelBtn.style.display = on ? 'inline-block' : 'none';
+}
+
+async function generateSinglePrompt(episodeNum, totalEp, promptNum, promptsPerEpisode, scenesCount, idea, style, promptDuration, previousSummary, dialogLang, motionMode, audioMode, location, plot, imageDesc, signal, synthesis, history, retryCount) {
+    const prompt = buildPrompt(
+        episodeNum, totalEp, promptNum, promptsPerEpisode, scenesCount,
+        idea, style, promptDuration, previousSummary,
+        dialogLang, motionMode, audioMode, location, plot, imageDesc, synthesis, history, retryCount
+    );
+    return await callOpenRouter(prompt, signal);
+}
+
+async function generateEpisode(episodeNum, totalEp, idea, style, promptsPerEpisode, scenesCount, promptDuration, previousSummary, dialogLang, motionMode, audioMode, location, plot, imageDesc, signal, episodeBlock, initialHistory) {
+    let summary = previousSummary;
+    let synthesis = lastStorySynthesis;
+    let history = (initialHistory || []).slice(-20);
+
+    let episodeHtml = renderEpisodeHeader(episodeNum, totalEp, promptsPerEpisode, promptDuration);
+    episodeBlock.innerHTML = episodeHtml;
+
+    for (let p = 1; p <= promptsPerEpisode; p++) {
+        statusDiv.innerHTML = '<div class="status loading">🎬 Épisode ' + episodeNum + '/' + totalEp + ' — prompt ' + p + '/' + promptsPerEpisode + '...</div>';
+
+        let data;
+        let retry = 0;
+        const maxRetries = 2;
+
+        while (true) {
+            try {
+                data = await generateSinglePrompt(
+                    episodeNum, totalEp, p, promptsPerEpisode, scenesCount,
+                    idea, style, promptDuration, summary,
+                    dialogLang, motionMode, audioMode, location, plot, imageDesc, signal,
+                    synthesis, history, retry
+                );
+            } catch (err) {
+                throw err;
+            }
+
+            const check = checkPromptConstraints(data, scenesCount, minDialoguesFor(episodeNum, p));
+            if (check.ok) break;
+
+            if (retry >= maxRetries) {
+                statusDiv.innerHTML = '<div class="status warning">⚠️ Prompt ' + p + ' : contraintes non respectées après ' + (retry + 1) + ' tentative(s) (' + check.reasons.join('; ') + '). On continue.</div>';
+                break;
+            }
+            retry++;
+            statusDiv.innerHTML = '<div class="status loading">🔄 Prompt ' + p + ' : ' + check.reasons.join('; ') + ' — retry ' + retry + '/' + maxRetries + '...</div>';
+        }
+
+        const cardHtml = renderPromptCard(data, episodeNum, p, promptsPerEpisode);
+        const cardDiv = document.createElement('div');
+        cardDiv.innerHTML = cardHtml;
+        episodeBlock.appendChild(cardDiv.firstChild);
+
+        summary = data.resume_fin || ('Fin du prompt ' + p + ' de l\'épisode ' + episodeNum);
+        lastPromptSummary = summary;
+
+        if (data.resume_histoire) {
+            lastStoryResume = data.resume_histoire;
+            history.push({ n: episodeNum + '.' + p, t: String(data.resume_histoire).slice(0, 400) });
+            if (history.length > 20) history = history.slice(-20);
+        }
+        if (data.synthese_histoire) {
+            lastStorySynthesis = String(data.synthese_histoire).trim().slice(0, 1500);
+        }
+
+        generatedPrompts++;
+        saveSession();
+    }
+    return summary;
+}
+
+async function generateAll() {
+    if (isGenerating) return;
+
+    const err = validateInputs();
+    if (err) { statusDiv.innerHTML = '<div class="status error">❌ ' + esc(err) + '</div>'; return; }
+
+    setGeneratingUI(true);
+    statusDiv.innerHTML = '<div class="status loading">🎬 Génération...</div>';
+    container.innerHTML = '';
+    generatedEpisodes = 0;
+    generatedPrompts = 0;
+    lastPromptSummary = '';
+    lastStorySynthesis = '';
+    lastStoryResume = '';
+    Object.keys(SEG_DATA).forEach(function(k) { delete SEG_DATA[k]; });
+
+    const idea = getIdea();
+    const style = getStyle();
+    const location = getLocation();
+    const plot = getPlot();
+    const promptsPerEpisode = getPromptsPerEpisode();
+    const scenesCount = getScenesPerPrompt();
+    const promptDuration = getPromptDuration();
+    const totalEp = getTotalEpisodes();
+    const toGenerate = getEpisodesToGenerate();
+    const dialogLang = getDialogLanguage();
+    const motionMode = getMotionMode();
+    const audioMode = getAudioMode();
+
+    currentAbortController = new AbortController();
+    const signal = currentAbortController.signal;
+
+    let summary = '';
+
+    try {
+        for (let e = 1; e <= toGenerate; e++) {
+            const episodeBlock = document.createElement('div');
+            episodeBlock.className = 'episode-block';
+            container.appendChild(episodeBlock);
+
+            summary = await generateEpisode(
+                e, totalEp, idea, style, promptsPerEpisode, scenesCount, promptDuration,
+                summary, dialogLang, motionMode, audioMode, location, plot, imageDescription,
+                signal, episodeBlock
+            );
+            generatedEpisodes++;
+            saveSession();
+        }
+
+        const isSeriesDone = generatedEpisodes >= totalEp;
+        statusDiv.innerHTML = '<div class="status success">✅ ' + toGenerate + ' épisode(s) généré(s) — ' + generatedPrompts + ' prompt(s) au total.' +
+            (isSeriesDone ? ' 🎉 Série terminée !' : '') + '</div>';
+        setGeneratingUI(false);
+        nextBtn.disabled = isSeriesDone;
+    } catch (e) {
+        if (e.name === 'AbortError') {
+            statusDiv.innerHTML = '<div class="status error">⏹ Génération annulée.</div>';
+        } else {
+            statusDiv.innerHTML = '<div class="status error">❌ Erreur : ' + esc(e.message) + '</div>';
+        }
+        setGeneratingUI(false);
+        nextBtn.disabled = generatedEpisodes >= totalEp;
+    } finally {
+        currentAbortController = null;
+        updateSessionInfo();
+    }
+}
+
+async function generateNextEpisode() {
+    if (isGenerating) return;
+    const totalEp = getTotalEpisodes();
+    if (generatedEpisodes >= totalEp) {
+        statusDiv.innerHTML = '<div class="status error">🎉 Tous les épisodes de la série sont générés.</div>';
+        return;
+    }
+
+    setGeneratingUI(true);
+    statusDiv.innerHTML = '<div class="status loading">🎬 Épisode ' + (generatedEpisodes + 1) + '/' + totalEp + '...</div>';
+
+    const idea = getIdea();
+    const style = getStyle();
+    const location = getLocation();
+    const plot = getPlot();
+    const promptsPerEpisode = getPromptsPerEpisode();
+    const scenesCount = getScenesPerPrompt();
+    const promptDuration = getPromptDuration();
+    const dialogLang = getDialogLanguage();
+    const motionMode = getMotionMode();
+    const audioMode = getAudioMode();
+
+    currentAbortController = new AbortController();
+    const signal = currentAbortController.signal;
+
+    const history = [];
+    sortedSegKeys().forEach(function(k) {
+        const d = SEG_DATA[k];
+        if (d && d.resume_histoire) history.push({ n: k.replace('-', '.'), t: String(d.resume_histoire).slice(0, 400) });
+    });
+
+    try {
+        const episodeNum = generatedEpisodes + 1;
+        const episodeBlock = document.createElement('div');
+        episodeBlock.className = 'episode-block';
+        container.appendChild(episodeBlock);
+
+        await generateEpisode(
+            episodeNum, totalEp, idea, style, promptsPerEpisode, scenesCount, promptDuration,
+            lastPromptSummary, dialogLang, motionMode, audioMode, location, plot, imageDescription,
+            signal, episodeBlock, history
+        );
+        generatedEpisodes++;
+        const isSeriesDone = generatedEpisodes >= totalEp;
+        statusDiv.innerHTML = '<div class="status success">✅ Épisode ' + episodeNum + ' généré.' +
+            (isSeriesDone ? ' 🎉 Série terminée !' : '') + '</div>';
+    } catch (e) {
+        if (e.name === 'AbortError') {
+            statusDiv.innerHTML = '<div class="status error">⏹ Génération annulée.</div>';
+        } else {
+            statusDiv.innerHTML = '<div class="status error">❌ Erreur : ' + esc(e.message) + '</div>';
+        }
+    } finally {
+        currentAbortController = null;
+    }
+
+    setGeneratingUI(false);
+    nextBtn.disabled = generatedEpisodes >= totalEp;
+    saveSession();
+}
+
+// Régénère UN SEUL prompt (remplace la carte existante)
+window.regenerateSinglePrompt = async function(episodeNum, promptNum) {
+    if (isGenerating) {
+        statusDiv.innerHTML = '<div class="status warning">⚠️ Une génération est déjà en cours. Attends la fin ou annule.</div>';
+        return;
+    }
+
+    const segKey = episodeNum + '-' + promptNum;
+    const oldData = SEG_DATA[segKey];
+    if (!oldData) {
+        statusDiv.innerHTML = '<div class="status error">❌ Données du prompt introuvables.</div>';
+        return;
+    }
+
+    // Contexte = état de l'histoire JUSTE AVANT ce prompt (pas la fin de la série)
+    const keys = sortedSegKeys();
+    const idx = keys.indexOf(segKey);
+    const prevKeys = keys.slice(0, idx);
+    const isLastSeg = idx === keys.length - 1;
+    let prevSummary = '';
+    let synthesisBefore = '';
+    if (prevKeys.length) {
+        const pd = SEG_DATA[prevKeys[prevKeys.length - 1]];
+        prevSummary = pd.resume_fin || '';
+        synthesisBefore = pd.synthese_histoire || '';
+    }
+    const historyBefore = prevKeys.slice(-6).map(function(k) {
+        return { n: k.replace('-', '.'), t: String(SEG_DATA[k].resume_histoire || '').slice(0, 400) };
+    }).filter(function(e) { return e.t; });
+    const totalEp = getTotalEpisodes();
+
+    setGeneratingUI(true);
+    statusDiv.innerHTML = '<div class="status loading">🔄 Régénération du prompt ' + promptNum + ' (épisode ' + episodeNum + ')...</div>';
+
+    currentAbortController = new AbortController();
+    const signal = currentAbortController.signal;
+
+    try {
+        let data;
+        let retry = 0;
+        const maxRetries = 2;
+
+        while (true) {
+            data = await generateSinglePrompt(
+                episodeNum, totalEp, promptNum, getPromptsPerEpisode(), getScenesPerPrompt(),
+                getIdea(), getStyle(), getPromptDuration(), prevSummary,
+                getDialogLanguage(), getMotionMode(), getAudioMode(), getLocation(), getPlot(),
+                imageDescription, signal, synthesisBefore, historyBefore, retry
+            );
+
+            const check = checkPromptConstraints(data, getScenesPerPrompt(), minDialoguesFor(episodeNum, promptNum));
+            if (check.ok) break;
+            if (retry >= maxRetries) break;
+            retry++;
+        }
+
+        const allCards = container.querySelectorAll('.prompt-card');
+        const targetId = 'pvPrompt-' + episodeNum + '-' + promptNum;
+        let targetCard = null;
+        allCards.forEach(function(card) {
+            if (card.querySelector('#' + targetId)) targetCard = card;
+        });
+
+        if (targetCard) {
+            const newHtml = renderPromptCard(data, episodeNum, promptNum, getPromptsPerEpisode());
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = newHtml;
+            targetCard.parentNode.replaceChild(tempDiv.firstChild, targetCard);
+        }
+
+        if (isLastSeg) {
+            lastPromptSummary = data.resume_fin || lastPromptSummary;
+            if (data.resume_histoire) lastStoryResume = data.resume_histoire;
+            if (data.synthese_histoire) lastStorySynthesis = String(data.synthese_histoire).trim().slice(0, 1500);
+            statusDiv.innerHTML = '<div class="status success">✅ Prompt ' + promptNum + ' régénéré.</div>';
+        } else {
+            statusDiv.innerHTML = '<div class="status warning">✅ Prompt ' + promptNum + ' régénéré. ⚠️ Vérifie le raccord avec le prompt suivant (tu peux le régénérer aussi).</div>';
+        }
+        saveSession();
+    } catch (e) {
+        if (e.name === 'AbortError') {
+            statusDiv.innerHTML = '<div class="status error">⏹ Régénération annulée.</div>';
+        } else {
+            statusDiv.innerHTML = '<div class="status error">❌ Erreur : ' + esc(e.message) + '</div>';
+        }
+    } finally {
+        currentAbortController = null;
+        setGeneratingUI(false);
+    }
+};
+
+// ============================================================
+// 13. EVENTS
+// ============================================================
+draftBtn.addEventListener('click', function() {
+    draftMode = !draftMode;
+    this.textContent = draftMode ? '🎯 Brouillon activé' : '📝 Mode brouillon';
+    this.style.background = draftMode ? '#dc2626' : '#f59e0b';
+    this.style.color = draftMode ? 'white' : '#0a0f1e';
+    statusDiv.innerHTML = draftMode ?
+        '<div class="status loading">🔧 Mode brouillon – 360p</div>' :
+        '<div class="status success">✅ Mode normal – ' + qualitySelect.value + '</div>';
+});
+
+generateBtn.addEventListener('click', generateAll);
+nextBtn.addEventListener('click', generateNextEpisode);
+cancelBtn.addEventListener('click', function() {
+    if (currentAbortController) currentAbortController.abort();
+});
+
+styleSelect.addEventListener('change', function() {
+    try { localStorage.setItem('style_preset', getStyle()); } catch (e) {}
+    updateStyleHint();
+    statusDiv.innerHTML = '<div class="status success">🎨 Style : ' + esc(getStylePreset(getStyle()).label) + ' — ce rendu sera répété dans chaque prompt.</div>';
+});
+
+pixverseModeSelect.addEventListener('change', function() {
+    try { localStorage.setItem('pixverse_mode', getPixverseMode()); } catch (e) {}
+    updateModeHint();
+    statusDiv.innerHTML = '<div class="status success">🎥 Mode PixVerse : ' + (getPixverseMode() === 'image2video' ? 'Image-to-Video (Règle 69 active)' : 'Text-to-Video (description obligatoire)') + '</div>';
+});
+
+promptDurationInput.addEventListener('input', function() {
+    updateSeriesCalc();
+});
+
+seriesMinutesInput.addEventListener('input', function() {
+    updateSeriesCalc();
+});
+
+promptsPerEpisodeSelect.addEventListener('change', function() {
+    updateSeriesCalc();
+});
+
+scenesPerPromptSelect.addEventListener('change', function() {
+    updateSeriesCalc();
+});
+
+episodesToGenerateInput.addEventListener('input', function() {
+    updateSeriesCalc();
+});
+
+document.getElementById('exportBtn').addEventListener('click', function() {
+    const payload = {
+        app: 'realisateur-ia-episodes',
+        version: 5,
+        exportedAt: new Date().toISOString(),
+        generatedEpisodes: generatedEpisodes,
+        generatedPrompts: generatedPrompts,
+        lastPromptSummary: lastPromptSummary,
+        lastStorySynthesis: lastStorySynthesis,
+        lastStoryResume: lastStoryResume,
+        idea: getIdea(),
+        location: getLocation(),
+        plot: getPlot(),
+        style: getStyle(),
+        pixverseMode: getPixverseMode(),
+        seriesMinutes: getSeriesMinutes(),
+        promptsPerEpisode: getPromptsPerEpisode(),
+        scenesPerPrompt: getScenesPerPrompt(),
+        promptDuration: getPromptDuration(),
+        episodesToGenerate: getEpisodesToGenerate(),
+        dialogLanguage: getDialogLanguage(),
+        motionMode: getMotionMode(),
+        audioMode: getAudioMode(),
+        quality: qualitySelect.value,
+        imageDescription: imageDescription,
+        segments: SEG_DATA
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'session-episodes-v5-' + new Date().toISOString().slice(0, 10) + '.json';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function() { URL.revokeObjectURL(a.href); }, 1500);
+    statusDiv.innerHTML = '<div class="status success">✅ Session exportée.</div>';
+});
+
+document.getElementById('importFile').addEventListener('change', function(e) {
+    const f = e.target.files[0];
+    if (!f) return;
+    const r = new FileReader();
+    r.onload = function(ev) {
+        try {
+            const d = JSON.parse(ev.target.result);
+            if (!d || d.app !== 'realisateur-ia-episodes') throw new Error('Fichier invalide.');
+            generatedEpisodes = d.generatedEpisodes || 0;
+            generatedPrompts = d.generatedPrompts || 0;
+            lastPromptSummary = d.lastPromptSummary || '';
+            lastStorySynthesis = d.lastStorySynthesis || '';
+            lastStoryResume = d.lastStoryResume || '';
+            if (d.idea) ideaInput.value = d.idea;
+            if (d.location) locationInput.value = d.location;
+            if (d.plot) plotInput.value = d.plot;
+            if (d.style && STYLE_PRESETS[d.style]) styleSelect.value = d.style;
+            if (d.pixverseMode) pixverseModeSelect.value = d.pixverseMode;
+            if (d.seriesMinutes) seriesMinutesInput.value = d.seriesMinutes;
+            if (d.promptsPerEpisode) promptsPerEpisodeSelect.value = d.promptsPerEpisode;
+            if (d.scenesPerPrompt) scenesPerPromptSelect.value = d.scenesPerPrompt;
+            if (d.promptDuration) promptDurationInput.value = d.promptDuration;
+            if (d.episodesToGenerate) episodesToGenerateInput.value = d.episodesToGenerate;
+            if (d.dialogLanguage) dialogLanguageSelect.value = d.dialogLanguage;
+            if (d.motionMode) motionModeSelect.value = d.motionMode;
+            if (d.audioMode) audioModeSelect.value = d.audioMode;
+            if (d.quality) qualitySelect.value = d.quality;
+            if (d.imageDescription) {
+                imageDescription = d.imageDescription;
+                memorySource.textContent = '(importée avec la session)';
+                memoryText.textContent = imageDescription;
+                memoryDisplay.style.display = 'block';
+            }
+            Object.keys(SEG_DATA).forEach(function(k) { delete SEG_DATA[k]; });
+            if (d.segments) Object.keys(d.segments).forEach(function(k) { SEG_DATA[k] = d.segments[k]; });
+            updateSeriesCalc();
+            renderAllSegments();
+
+            updateStyleHint();
+            updateModeHint();
+            updateSeriesCalc();
+            saveSession();
+            statusDiv.innerHTML = '<div class="status success">✅ Session importée — ' + generatedPrompts + ' prompt(s).</div>';
+        } catch (err) {
+            statusDiv.innerHTML = '<div class="status error">❌ Import impossible : ' + esc(err.message) + '</div>';
+        }
+    };
+    r.readAsText(f);
+    this.value = '';
+});
+
+document.getElementById('newSessionBtn').addEventListener('click', function() {
+    if (generatedEpisodes > 0 && !confirm('Effacer la session (' + generatedEpisodes + ' épisode(s)) et repartir de zéro ?')) return;
+    clearSession();
+    container.innerHTML = '';
+    Object.keys(SEG_DATA).forEach(function(k) { delete SEG_DATA[k]; });
+    statusDiv.innerHTML = '<div class="status success">🆕 Nouvelle session — départ au prompt 1.</div>';
+});
+
+window.addEventListener('load', function() {
+    try {
+        const savedProvider = localStorage.getItem('provider');
+        if (savedProvider && PROVIDERS[savedProvider]) providerSelect.value = savedProvider;
+        const savedMode = localStorage.getItem('pixverse_mode');
+        if (savedMode === 'image2video' || savedMode === 'text2video') pixverseModeSelect.value = savedMode;
+        const savedStyle = localStorage.getItem('style_preset');
+        if (savedStyle && STYLE_PRESETS[savedStyle]) styleSelect.value = savedStyle;
+    } catch (e) {}
+    updateProviderUI();
+    updateStyleHint();
+    updateModeHint();
+    updateSeriesCalc();
+    loadSession();
+    updateSessionInfo();
+});
+
+document.getElementById('listModelsBtn').addEventListener('click', async function() {
+    const apiKey = getApiKey();
+    if (!apiKey) { statusDiv.innerHTML = '<div class="status error">❌ Entrez votre clé API.</div>'; return; }
+    statusDiv.innerHTML = '<div class="status loading">🔄 Récupération des modèles...</div>';
+    try {
+        const r = await fetch(getModelsUrl(), { headers: { 'Authorization': 'Bearer ' + apiKey } });
+        if (!r.ok) throw new Error('Erreur API (' + r.status + ') : ' + await r.text());
+        const d = await r.json();
+        const ids = (d.data || []).map(function(m) { return m.id; }).filter(Boolean);
+        if (!ids.length) throw new Error('Aucun modèle renvoyé.');
+        const previous = modelSelect.value;
+        modelSelect.innerHTML = '';
+        ids.forEach(function(id) {
+            const o = document.createElement('option');
+            o.value = id; o.textContent = id;
+            modelSelect.appendChild(o);
+        });
+        let savedModel = '';
+        try { savedModel = localStorage.getItem('model_' + getProvider()) || ''; } catch (e) {}
+        if (savedModel && ids.indexOf(savedModel) !== -1) modelSelect.value = savedModel;
+        else if (ids.indexOf(previous) !== -1) modelSelect.value = previous;
+        statusDiv.innerHTML = '<div class="status success">✅ ' + ids.length + ' modèles disponibles : ' + ids.join(', ') + '</div>';
+    } catch (err) {
+        statusDiv.innerHTML = '<div class="status error">❌ ' + esc(err.message) + '</div>';
+    }
+});
+</script>
+
+
+</body></html>
